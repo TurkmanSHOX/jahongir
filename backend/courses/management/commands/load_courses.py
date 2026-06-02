@@ -1,5 +1,9 @@
+﻿from pathlib import Path
+import re
+
 from django.contrib.auth import get_user_model
 from django.core.management.base import BaseCommand
+from django.db import transaction
 
 from courses.models import Course
 from lessons.models import Lesson, LessonContent
@@ -9,7 +13,7 @@ User = get_user_model()
 
 
 class Command(BaseCommand):
-    help = "Demo kurs, dars, kontent va testlarni yaratadi yoki yangilaydi."
+    help = "Workbookdan olingan test mavzularini kurs, dars va testlarga o'zgartiradi."
 
     def handle(self, *args, **options):
         teacher, created = User.objects.get_or_create(
@@ -34,173 +38,249 @@ class Command(BaseCommand):
         teacher.is_superuser = True
         teacher.save()
 
-        for course_index, course_data in enumerate(self.courses_data(), start=1):
-            course, _ = Course.objects.update_or_create(
-                title=course_data["title"],
-                defaults={
-                    "description": course_data["description"],
-                    "duration": course_data["duration"],
-                    "semester": course_data["semester"],
-                    "level": course_data["level"],
-                    "objectives": "\n".join(course_data["objectives"]),
-                    "expected_outcomes": "\n".join(course_data["outcomes"]),
-                    "instructor": teacher,
-                },
-            )
+        courses_data = self.parse_workbook()
+        if not courses_data:
+            self.stdout.write(self.style.ERROR("Workbookdan kurs ma'lumotlari topilmadi yoki fayl formati noto'g'ri."))
+            return
 
-            for order, lesson_data in enumerate(course_data["lessons"], start=1):
-                lesson, _ = Lesson.objects.update_or_create(
-                    course=course,
-                    order=order,
+        Course.objects.all().delete()
+        self.stdout.write(self.style.WARNING("Oldingi kurslar va ular bilan bog'liq ma'lumotlar olib tashlandi."))
+
+        with transaction.atomic():
+            for course_index, course_data in enumerate(courses_data, start=1):
+                course, _ = Course.objects.update_or_create(
+                    title=course_data["title"],
                     defaults={
-                        "title": lesson_data["title"],
-                        "description": lesson_data["description"],
-                        "duration": lesson_data["duration"],
-                        "has_test": True,
+                        "description": course_data["description"],
+                        "duration": course_data["duration"],
+                        "semester": course_data["semester"],
+                        "level": course_data["level"],
+                        "objectives": "\n".join(course_data["objectives"]),
+                        "expected_outcomes": "\n".join(course_data["outcomes"]),
+                        "instructor": teacher,
                     },
                 )
 
-                LessonContent.objects.update_or_create(
-                    lesson=lesson,
-                    order=1,
-                    defaults={
-                        "title": f"{lesson.title}: asosiy mavzu",
-                        "content_type": "text",
-                        "content": lesson_data["content"],
-                    },
-                )
-
-                test, _ = Test.objects.update_or_create(
-                    lesson=lesson,
-                    defaults={
-                        "title": f"{lesson.title} testi",
-                        "description": f"{lesson.title} bo'yicha qisqa tekshiruv testi.",
-                        "time_limit": 15,
-                        "passing_score": 70,
-                        "is_active": True,
-                    },
-                )
-                if lesson.test_id != test.id:
-                    lesson.test = test
-                    lesson.has_test = True
-                    lesson.save(update_fields=["test", "has_test", "updated_at"])
-
-                for question_order, question in enumerate(lesson_data["questions"], start=1):
-                    Question.objects.update_or_create(
-                        test=test,
-                        order=question_order,
+                for order, lesson_data in enumerate(course_data["lessons"], start=1):
+                    lesson, _ = Lesson.objects.update_or_create(
+                        course=course,
+                        order=order,
                         defaults={
-                            "question_text": question["question"],
-                            "options": question["options"],
-                            "correct_answer": question["options"][question["correct"]],
+                            "title": lesson_data["title"],
+                            "description": lesson_data["description"],
+                            "duration": lesson_data["duration"],
+                            "has_test": True,
                         },
                     )
+
+                    LessonContent.objects.update_or_create(
+                        lesson=lesson,
+                        order=1,
+                        defaults={
+                            "title": f"{lesson.title}: asosiy mavzu",
+                            "content_type": "text",
+                            "content": lesson_data["content"],
+                        },
+                    )
+
+                    test, _ = Test.objects.update_or_create(
+                        lesson=lesson,
+                        defaults={
+                            "title": f"{lesson.title} testi",
+                            "description": f"{lesson.title} bo'yicha qisqa tekshiruv testi.",
+                            "time_limit": 15,
+                            "passing_score": 70,
+                            "is_active": True,
+                        },
+                    )
+                    if lesson.test_id != test.id:
+                        lesson.test = test
+                        lesson.has_test = True
+                        lesson.save(update_fields=["test", "has_test", "updated_at"])
+
+                    for question_order, question in enumerate(lesson_data["questions"], start=1):
+                        Question.objects.update_or_create(
+                            test=test,
+                            order=question_order,
+                            defaults={
+                                "question_text": question["question"],
+                                "options": question["options"],
+                                "correct_answer": question["options"][question["correct"]],
+                            },
+                        )
 
             self.stdout.write(self.style.SUCCESS(f"{course_index}. {course.title} tayyor"))
 
         self.stdout.write(self.style.SUCCESS("Barcha demo kurslar, darslar va testlar tayyor."))
 
-    def courses_data(self):
-        return [
-            {
-                "title": "Matematika",
-                "description": "Algebra, geometriya va funksiyalar bo'yicha akademik litsey kursi.",
-                "duration": "12 hafta",
-                "semester": "1-semestr",
-                "level": "beginner",
-                "objectives": [
-                    "Algebraik ifodalarni soddalashtirish",
-                    "Tenglama va tengsizliklarni yechish",
-                    "Funksiya grafiklarini tahlil qilish",
-                ],
-                "outcomes": ["Masalalarni bosqichma-bosqich yechadi", "Testlarda barqaror natija ko'rsatadi"],
-                "lessons": [
-                    self.lesson(
-                        "Algebraik ifodalar",
-                        "Ifodalarni soddalashtirish va ko'paytuvchilarga ajratish.",
-                        "Algebraik ifoda sonlar, o'zgaruvchilar va amallardan tuziladi. O'xshash hadlarni qo'shish, qavslarni ochish va formulalardan foydalanish masalani tez va aniq yechishga yordam beradi.",
-                        [("(a + b)^2 formulasi qaysi?", ["a^2 + 2ab + b^2", "a^2 + b^2", "a^2 - b^2", "a + b"], 0)],
-                    ),
-                    self.lesson(
-                        "Tenglamalar",
-                        "Chiziqli va kvadrat tenglamalarni yechish.",
-                        "Tenglama yechimi tenglikni rost qiladigan qiymatdir. Chiziqli tenglamalarda noma'lumni ajratamiz, kvadrat tenglamalarda diskriminant yoki ko'paytuvchilarga ajratishdan foydalanamiz.",
-                        [("2x + 3 = 7 tenglamaning yechimi?", ["x = 2", "x = 3", "x = 4", "x = 1"], 0)],
-                    ),
-                    self.lesson(
-                        "Funksiyalar",
-                        "Funksiya tushunchasi va grafiklar.",
-                        "Funksiya har bir x qiymatga bitta y qiymatni mos qo'yadi. Chiziqli funksiya grafigi to'g'ri chiziq, kvadrat funksiya grafigi parabola bo'ladi.",
-                        [("y = 2x + 3 grafigi qanday?", ["To'g'ri chiziq", "Parabola", "Aylana", "Giperbola"], 0)],
-                    ),
-                ],
-            },
-            {
-                "title": "Fizika",
-                "description": "Mexanika, termodinamika va elektromagnetizm asoslari.",
-                "duration": "10 hafta",
-                "semester": "1-semestr",
-                "level": "intermediate",
-                "objectives": ["Kuch va harakat qonunlarini tushunish", "Energiya almashinuvini izohlash"],
-                "outcomes": ["Formulalarni real masalalarda qo'llaydi", "Fizik jarayonlarni tahlil qiladi"],
-                "lessons": [
-                    self.lesson("Mexanika asoslari", "Nyuton qonunlari va harakat.", "Mexanika jismlarning harakati va ularga ta'sir qiluvchi kuchlarni o'rganadi. Nyutonning ikkinchi qonuni kuch, massa va tezlanish orasidagi bog'lanishni beradi.", [("Nyutonning ikkinchi qonuni?", ["F = ma", "F = mv", "F = m/a", "F = a/m"], 0)]),
-                    self.lesson("Termodinamika", "Issiqlik va temperatura.", "Termodinamika issiqlik, ish va energiya almashinuvini o'rganadi. Ideal gaz holati bosim, hajm va temperatura orqali ifodalanadi.", [("Ideal gaz tenglamasi?", ["PV = nRT", "PV = T", "P + V = nR", "P/V = nR"], 0)]),
-                    self.lesson("Elektromagnetizm", "Elektr va magnit maydonlar.", "Elektr zaryadlar maydon hosil qiladi. Magnit oqim o'zgarganda o'tkazgichda induksiya EYuK paydo bo'ladi.", [("Faradey qonuni nimani tushuntiradi?", ["Induksiya EYuK hosil bo'lishini", "Issiqlik ajralishini", "Bosim ortishini", "Massa saqlanishini"], 0)]),
-                ],
-            },
-            {
-                "title": "Kimyo",
-                "description": "Atom tuzilishi, reaksiyalar va organik kimyo.",
-                "duration": "10 hafta",
-                "semester": "2-semestr",
-                "level": "intermediate",
-                "objectives": ["Modda tuzilishini tushunish", "Reaksiya turlarini farqlash"],
-                "outcomes": ["Kimyoviy tenglamalarni tahlil qiladi", "Oddiy hisob-kitoblarni bajaradi"],
-                "lessons": [
-                    self.lesson("Atom va molekula", "Atom tuzilishi va bog'lanishlar.", "Atom proton, neytron va elektronlardan tashkil topadi. Kimyoviy bog'lar atomlarning elektron almashishi yoki bo'lishishi orqali yuzaga keladi.", [("Protonlar soni nima deyiladi?", ["Atom raqami", "Massa raqami", "Valentlik", "Molekula"], 0)]),
-                    self.lesson("Kimyoviy reaksiyalar", "Reaksiya turlari va tezligi.", "Kimyoviy reaksiya moddalarning yangi moddalarga aylanishidir. Katalizator reaksiya tezligini oshiradi, lekin sarflanmaydi.", [("Katalizator nima qiladi?", ["Reaksiya tezligini oshiradi", "Reaksiyani to'xtatadi", "Massani yo'qotadi", "Hajmni nol qiladi"], 0)]),
-                    self.lesson("Organik kimyo", "Uglerod birikmalari.", "Organik kimyo uglerod birikmalarini o'rganadi. Alkanlar faqat bitta bog'li to'yingan uglevodorodlardir.", [("Alkanlarda qanday bog' ustun?", ["Bitta bog'", "Ikki bog'", "Uch bog'", "Ion bog'"], 0)]),
-                ],
-            },
-            {
-                "title": "Ona tili",
-                "description": "Imlo, sintaksis va adabiyot asoslari.",
-                "duration": "8 hafta",
-                "semester": "2-semestr",
-                "level": "beginner",
-                "objectives": ["Imlo qoidalarini mustahkamlash", "Gap tuzilishini tahlil qilish"],
-                "outcomes": ["Matnni ravon yozadi", "Gap bo'laklarini ajratadi"],
-                "lessons": [
-                    self.lesson("Imlo qoidalari", "To'g'ri yozish me'yorlari.", "Imlo qoidalari so'zlarni adabiy til me'yorlariga mos yozishni belgilaydi. To'g'ri yozish savodxonlikning asosiy ko'rsatkichidir.", [("'Kitob' so'zida nechta harf bor?", ["5", "4", "3", "6"], 0)]),
-                    self.lesson("Sintaksis", "Gap va uning bo'laklari.", "Sintaksis so'z birikmasi va gap tuzilishini o'rganadi. Gapning bosh bo'laklari ega va kesim hisoblanadi.", [("Gapning bosh bo'laklari?", ["Ega va kesim", "Aniqlovchi va hol", "Undalma", "Kirish so'z"], 0)]),
-                    self.lesson("Adabiyot tarixi", "Mumtoz va zamonaviy adabiyot.", "Adabiyot tarixi ijodkorlar, asarlar va badiiy jarayonlarni davrlar kesimida o'rganadi.", [("Alisher Navoiy qaysi asrda yashagan?", ["XV asr", "XIII asr", "XVII asr", "XX asr"], 0)]),
-                ],
-            },
-            {
-                "title": "Tarix",
-                "description": "Jahon tarixi va O'zbekiston tarixi bo'yicha tayanch kurs.",
-                "duration": "9 hafta",
-                "semester": "1-semestr",
-                "level": "beginner",
-                "objectives": ["Tarixiy davrlarni farqlash", "Sabab-oqibat bog'lanishini tushunish"],
-                "outcomes": ["Voqealarni xronologik tartiblaydi", "Manbalarni solishtiradi"],
-                "lessons": [
-                    self.lesson("Qadimgi sivilizatsiyalar", "Dastlabki davlatlar va madaniyatlar.", "Qadimgi sivilizatsiyalar daryo vodiylarida shakllangan. Mesopotamiya Tigr va Frot oralig'ida joylashgan.", [("Mesopotamiya qayerda joylashgan?", ["Tigr va Frot oralig'ida", "Nil bo'yida", "Amudaryo bo'yida", "Hind okeanida"], 0)]),
-                    self.lesson("O'zbekiston tarixi", "Temuriylar va mustaqillik davri.", "O'zbekiston tarixi qadimgi shaharlar, buyuk davlatlar va mustaqillik davridagi taraqqiyot jarayonlarini o'z ichiga oladi.", [("Amir Temur davlatining markazi?", ["Samarqand", "Xiva", "Qo'qon", "Termiz"], 0)]),
-                    self.lesson("Zamonaviy jahon tarixi", "XX va XXI asr voqealari.", "Zamonaviy tarix urushlar, xalqaro tashkilotlar, texnologik taraqqiyot va globallashuv jarayonlarini o'rganadi.", [("Ikkinchi jahon urushi qachon tugagan?", ["1945", "1918", "1939", "1991"], 0)]),
-                ],
-            },
-        ]
+    def parse_workbook(self):
+        source_path = Path(__file__).resolve().parents[4] / "backend" / "test_source.txt"
+        if not source_path.exists():
+            self.stderr.write(f"Workbook fayli topilmadi: {source_path}")
+            return []
 
-    def lesson(self, title, description, content, questions, duration="35 daqiqa"):
-        return {
-            "title": title,
-            "description": description,
-            "content": content,
-            "duration": duration,
-            "questions": [
-                {"question": question, "options": options, "correct": correct}
-                for question, options, correct in questions
-            ],
-        }
+        raw_text = source_path.read_text(encoding="utf-8", errors="ignore").replace("\r\n", "\n")
+        heading_pattern = re.compile(r'^(#{1,2})\s*(.+)$', flags=re.MULTILINE)
+        matches = list(heading_pattern.finditer(raw_text))
+
+        current_subject = "MS Excel"
+        sections = []
+
+        for index, match in enumerate(matches):
+            heading_text = match.group(2).strip()
+            next_start = matches[index + 1].start() if index + 1 < len(matches) else len(raw_text)
+            section_text = raw_text[match.end():next_start].strip()
+
+            if self.is_subject_heading(heading_text) and not self.contains_questions(section_text):
+                current_subject = self.infer_course(heading_text, current_subject)
+                continue
+
+            topic_title = self.parse_topic_title(heading_text)
+            if topic_title is None:
+                continue
+
+            question_items = self.parse_questions(section_text)
+            if not question_items:
+                current_subject = self.infer_course(heading_text, current_subject)
+                continue
+
+            course_title = self.infer_course(heading_text, current_subject)
+            sections.append(
+                {
+                    "title": topic_title,
+                    "subject": course_title,
+                    "content": self.extract_section_summary(section_text),
+                    "questions": question_items,
+                }
+            )
+
+        courses = {}
+        for section in sections:
+            subject = section["subject"]
+            if subject not in courses:
+                courses[subject] = {
+                    "title": subject,
+                    "description": f"{subject} bo'yicha 1-kurs ishchi dastur testlari.",
+                    "duration": "12 hafta",
+                    "semester": "1-kurs",
+                    "level": "intermediate",
+                    "objectives": [f"{subject} asosiy mavzularini o'rganish"],
+                    "outcomes": [f"{subject} bo'yicha asosiy tushunchalarni egallash"],
+                    "lessons": [],
+                }
+
+            courses[subject]["lessons"].append(
+                {
+                    "title": section["title"],
+                    "description": f"{section['title']} bo'yicha test darsi.",
+                    "content": section["content"],
+                    "duration": "15 daqiqa",
+                    "questions": section["questions"],
+                }
+            )
+
+        return list(courses.values())
+
+    def parse_topic_title(self, heading_text):
+        topic_match = re.search(r'^\s*\d+\s*-\s*MAVZU:\s*(.+)$', heading_text, flags=re.IGNORECASE)
+        if topic_match:
+            return topic_match.group(1).strip()
+
+        normalized = heading_text.strip()
+        if normalized.upper().startswith("MA'LUMOTLAR OMBORI"):
+            return "MA'LUMOTLAR OMBORI (MS ACCESS)"
+        if normalized.upper().startswith("AXBOROT XAVFSIZLIGI"):
+            return "AXBOROT XAVFSIZLIGI"
+
+        return None
+
+    def is_subject_heading(self, heading_text):
+        normalized = heading_text.lower()
+        return any(
+            keyword in normalized
+            for keyword in [
+                "ma'lumotlar ombori",
+                "axborot xavfsizligi",
+                "kompyuter grafikasi",
+                "photoshop",
+                "web-sahifa",
+                "web-dizayn",
+                "web-sayt",
+            ]
+        )
+
+    def contains_questions(self, section_text):
+        return bool(re.search(r'^\*\*\d+\.', section_text, flags=re.MULTILINE))
+
+    def infer_course(self, heading_text, current_subject="MS Excel"):
+        normalized = heading_text.lower()
+        if "delphi" in normalized:
+            return "Delphi"
+        if "photoshop" in normalized or "kompyuter grafikasi" in normalized:
+            return "Photoshop"
+        if "axborot xavfsizligi" in normalized:
+            return "Axborot xavfsizligi"
+        if "web" in normalized or "html" in normalized:
+            return "Web-dizayn"
+        if "access" in normalized or "ma'lumotlar ombori" in normalized or "mbbt" in normalized:
+            return "MS Access"
+        if "excel" in normalized:
+            return "MS Excel"
+        return current_subject
+
+    def extract_section_summary(self, section_text):
+        for line in section_text.splitlines():
+            cleaned = line.strip()
+            if cleaned and not cleaned.startswith("**") and not re.match(r'^[A-D]\)', cleaned):
+                return cleaned
+        return ""
+
+    def parse_questions(self, section_text):
+        lines = section_text.splitlines()
+        questions = []
+        current = None
+
+        for line in lines:
+            line = line.strip()
+            if not line:
+                continue
+
+            question_match = re.match(r'^\*\*(\d+)\.\*\*\s*(.+)$', line)
+            if question_match:
+                if current is not None:
+                    questions.append(current)
+                current = {
+                    "question": question_match.group(2).strip(),
+                    "options": [],
+                    "answer": None,
+                }
+                continue
+
+            option_match = re.match(r'^([A-D])\)\s*(.+)$', line)
+            if option_match and current is not None:
+                current["options"].append(option_match.group(2).strip())
+                continue
+
+            answer_match = re.search(r'[Jј]av[^\s]*:\s*([A-D])', line, flags=re.IGNORECASE)
+            if answer_match and current is not None:
+                current["answer"] = answer_match.group(1).upper()
+                continue
+
+        if current is not None:
+            questions.append(current)
+
+        parsed = []
+        for item in questions:
+            if len(item["options"]) < 4 or item["answer"] is None:
+                continue
+            index = ord(item["answer"]) - ord("A")
+            if 0 <= index < len(item["options"]):
+                parsed.append(
+                    {
+                        "question": item["question"],
+                        "options": item["options"],
+                        "correct": index,
+                    }
+                )
+
+        return parsed
