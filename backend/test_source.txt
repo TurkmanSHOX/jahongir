@@ -1,0 +1,4435 @@
+# 1-MAVZU: MS Excel dasturida sodda ifodalarni hisoblash (1–10 test)
+
+**1.** Excelda formula qaysi belgi bilan boshlanadi?
+A) @
+B) #
+C) =
+D) &
+**Javob: C**
+
+**2.** Excelda 15+25 ni hisoblash uchun to‘g‘ri formula qaysi?
+A) 15+25
+B) =15+25
+C) +15+25
+D) (15+25)
+**Javob: B**
+
+**3.** Excelda ko‘paytirish amali qaysi belgi bilan bajariladi?
+A) x
+B) #
+C) *
+D) %
+**Javob: C**
+
+**4.** Excelda bo‘lish amali qaysi belgi yordamida bajariladi?
+A) :
+B) \\ 
+C) /
+D) |
+**Javob: C**
+
+**5.** =(10+5)*2 formulasi natijasi nechaga teng?
+A) 20
+B) 25
+C) 30
+D) 15
+**Javob: C**
+
+**6.** Katakka kiritilgan formula natijasi qayerda aks etadi?
+A) Nom maydonida
+B) Katakda
+C) Menyuda
+D) Holat satrida
+**Javob: B**
+
+**7.** Excelda darajaga oshirish amali uchun qaysi belgi ishlatiladi?
+A) *
+B) ^
+C) &
+D) %
+**Javob: B**
+
+**8.** =(5^2)+10 formulasi natijasi?
+A) 15
+B) 25
+C) 35
+D) 20
+**Javob: C**
+
+**9.** Formula tahrirlash uchun qaysi tugma ishlatiladi?
+A) F1
+B) F2
+C) F3
+D) F5
+**Javob: B**
+
+**10.** Excelning asosiy vazifasi:
+A) Video montaj qilish
+B) Jadval va hisob-kitoblar bilan ishlash
+C) Ovoz yozish
+D) Rasm chizish
+**Javob: B**
+
+---
+
+# 2-MAVZU: Murojaatdan foydalanib amal bajarishda nusxalashning afzalligi (11–20 test)
+
+**11.** Excelda katakka murojaat nima?
+A) Formula nomi
+B) Katak manzili
+C) Jadval nomi
+D) Fayl nomi
+**Javob: B**
+
+**12.** A1 yozuvi nimani bildiradi?
+A) Ustun nomi
+B) Qator nomi
+C) Katak manzili
+D) Formula
+**Javob: C**
+
+**13.** Nisbiy murojaat qaysi ko‘rinishda yoziladi?
+A) $A$1
+B) A1
+C) A$1
+D) $A1
+**Javob: B**
+
+**14.** Absolyut murojaat qaysi ko‘rinishda yoziladi?
+A) A1
+B) A:A
+C) $A$1
+D) A$1
+**Javob: C**
+
+**15.** Aralash murojaatga misol:
+A) A1
+B) $A$1
+C) A:A
+D) A$1
+**Javob: D**
+
+**16.** Formulani nusxalashda nisbiy murojaat qanday o‘zgaradi?
+A) O‘zgarmaydi
+B) Avtomatik moslashadi
+C) O‘chib ketadi
+D) Xato beradi
+**Javob: B**
+
+**17.** Absolyut murojaat qachon qo‘llaniladi?
+A) O‘zgarmas qiymat kerak bo‘lganda
+B) Diagramma yaratishda
+C) Fayl saqlashda
+D) Chop etishda
+**Javob: A**
+
+**18.** $ belgisi nima vazifani bajaradi?
+A) Katakni yashiradi
+B) Murojaatni mahkamlaydi
+C) Ustunni kengaytiradi
+D) Formulani o‘chiradi
+**Javob: B**
+
+**19.** Formulani tez nusxalash uchun nima ishlatiladi?
+A) Fill Handle
+B) Ribbon
+C) Formula Bar
+D) Name Box
+**Javob: A**
+
+**20.** Nusxalashning asosiy afzalligi:
+A) Xotirani tozalaydi
+B) Vaqtni tejaydi
+C) Faylni yopadi
+D) Diagramma yaratadi
+**Javob: B**
+
+---
+
+# 3-MAVZU: Boshqa varaq yoki kitobga murojaat (21–30 test)
+
+**21.** Excelda boshqa varaqdagi katakka murojaat qilish uchun nima ishlatiladi?
+A) ! belgisi
+B) ? belgisi
+C) % belgisi
+D) & belgisi
+**Javob: A**
+
+**22.** Sheet2!A1 nimani bildiradi?
+A) A1 katak
+B) Sheet2 varag‘idagi A1 katak
+C) Formula xatosi
+D) Diagramma
+**Javоб: B**
+
+**23.** Bir ish kitobida nechta varaq bo‘lishi mumkin?
+A) Faqat 1 ta
+B) Faqat 3 ta
+C) Bir nechta
+D) 2 ta
+**Javоб: C**
+
+**24.** Ish kitobi ingliz tilida nima deyiladi?
+A) Worksheet
+B) Workbook
+C) Document
+D) Table
+**Javоб: B**
+
+**25.** Varaq nomini o‘zgartirish uchun nima qilinadi?
+A) Ikki marta bosiladi
+B) O‘chirib tashlanadi
+C) Saqlanadi
+D) Chiqiladi
+**Javоб: A**
+
+**26.** Yangi varaq qo‘shish tugmasi odatda qayerda joylashgan?
+A) Status satrida
+B) Varaq yorliqlari yonida
+C) Formula satrida
+D) Menyuda emas
+**Javоб: B**
+
+**27.** Tashqi faylga murojaat qilish nima deyiladi?
+A) Internal Reference
+B) External Reference
+C) Simple Formula
+D) Local Formula
+**Javоб: B**
+
+**28.** Boshqa kitobga bog‘langan formula nima qiladi?
+A) Ma'lumot almashadi
+B) O‘chadi
+C) Chop etadi
+D) Formatlaydi
+**Javоб: A**
+
+**29.** Varaqni nusxalash mumkinmi?
+A) Yo‘q
+B) Ha
+C) Faqat Office 2003 da
+D) Faqat Excel Online da
+**Javоб: B**
+
+**30.** Excelda varaq nomida bo‘sh joy bo‘lishi mumkinmi?
+A) Yo‘q
+B) Ha
+C) Faqat raqamlar
+D) Faqat lotin harflari
+**Javоб: B**
+
+---
+
+# 4-MAVZU: Funksiya argumenti oynasi (31–40 test)
+
+**31.** Excelda funksiya kiritish oynasi qanday nomlanadi?
+A) Function Arguments
+B) Insert Table
+C) Format Cells
+D) Name Manager
+**Javоб: A**
+
+**32.** Funksiya ustasi qanday ataladi?
+A) Formula Editor
+B) Function Wizard
+C) Sheet Manager
+D) Cell Editor
+**Javоб: B**
+
+**33.** Funksiya qo‘shish tugmasi:
+A) fx
+B) @
+C) #
+D) $
+**Javоб: A**
+
+**34.** Argument nima?
+A) Funksiyaga beriladigan qiymat
+B) Diagramma
+C) Jadval
+D) Ustun
+**Javоб: A**
+
+**35.** SUM funksiyasi nima qiladi?
+A) O‘rtacha qiymat topadi
+B) Yig‘indi hisoblaydi
+C) Minimum topadi
+D) Sanaydi
+**Javоб: B**
+
+**36.** MAX funksiyasi vazifasi:
+A) Eng katta qiymatni topadi
+B) Eng kichik qiymatni topadi
+C) O‘rtacha hisoblaydi
+D) Sanaydi
+**Javоб: A**
+
+**37.** MIN funksiyasi nima qiladi?
+A) Maksimum topadi
+B) Eng kichik qiymatni topadi
+C) Yig‘adi
+D) Formatlaydi
+**Javоб: B**
+
+**38.** AVERAGE funksiyasi:
+A) O‘rtacha qiymat hisoblaydi
+B) Eng katta sonni topadi
+C) Diagramma yaratadi
+D) Matn birlashtiradi
+**Javоб: A**
+
+**39.** Funksiya natijasi qayerda ko‘rinadi?
+A) Katakda
+B) Menyuda
+C) Status satrida
+D) Printerda
+**Javоб: A**
+
+**40.** Funksiyalar kutubxonasi qaysi lentada joylashgan?
+A) Data
+B) Formulas
+C) View
+D) Help
+**Javоб: B**
+
+---
+
+# 5-MAVZU: Matnli funksiyalar va mantiqiy funksiyalar (41–50 test)
+
+**41.** Matnlarni birlashtirish uchun qaysi funksiya ishlatiladi?
+A) SUM
+B) CONCATENATE
+C) MAX
+D) IF
+**Javоб: B**
+
+**42.** LEFT funksiyasi nima qiladi?
+A) Matnning chap tomonidan belgilar ajratadi
+B) Matnning o‘ng tomonidan belgilar ajratadi
+C) Matn uzunligini hisoblaydi
+D) Matnni katta harfga aylantiradi
+**Javоб: A**
+
+**43.** RIGHT funksiyasi nima uchun xizmat qiladi?
+A) Chap tomondan ajratadi
+B) O‘ng tomondan ajratadi
+C) Matnni birlashtiradi
+D) Matnni o‘chiradi
+**Javоб: B**
+
+**44.** LEN funksiyasi nima qiladi?
+A) Matn uzunligini hisoblaydi
+B) Matnni katta harf qiladi
+C) Matnni kichik harf qiladi
+D) Matnni birlashtiradi
+**Javоб: A**
+
+**45.** UPPER funksiyasi vazifasi:
+A) Kichik harf qiladi
+B) Bosh harf qiladi
+C) Belgilar sonini topadi
+D) Matnni kesadi
+**Javоб: B**
+
+**46.** LOWER funksiyasi nima qiladi?
+A) Barcha harflarni kichik qiladi
+B) Barcha harflarni katta qiladi
+C) Belgilarni sanaydi
+D) Matnni ajratadi
+**Javоб: A**
+
+**47.** IF funksiyasi qanday funksiyaga kiradi?
+A) Statistik
+B) Mantiqiy
+C) Matematik
+D) Moliyaviy
+**Javоб: B**
+
+**48.** IF funksiyasi nimani tekshiradi?
+A) Diagrammani
+B) Shartni
+C) Ustunni
+D) Varaqni
+**Javоб: B**
+
+**49.** TRUE nimani anglatadi?
+A) Xato
+B) Yolg‘on
+C) Rost
+D) Bo‘sh katak
+**Javоб: C**
+
+**50.** FALSE nimani anglatadi?
+A) Rost
+B) Yolg‘on
+C) Son
+D) Formula
+**Javоб: B**
+
+---
+
+# 6-MAVZU: MS Excelda matnli va mantiqiy funksiyalar (51–60 test)
+
+**51.** CONCATENATE funksiyasining vazifasi:
+A) Matnlarni qo‘shish
+B) Sonlarni qo‘shish
+C) Diagramma yaratish
+D) Ustun qo‘shish
+**Javоб: A**
+
+**52.** =LEN("Excel") natijasi nechaga teng?
+A) 4
+B) 5
+C) 6
+D) 7
+**Javоб: B**
+
+**53.** =UPPER("excel") natijasi:
+A) Excel
+B) EXCEL
+C) excel
+D) ExCeL
+**Javоб: B**
+
+**54.** =LOWER("EXCEL") natijasi:
+A) excel
+B) EXCEL
+C) Excel
+D) eXCEL
+**Javоб: A**
+
+**55.** IF funksiyasida nechta asosiy argument mavjud?
+A) 1
+B) 2
+C) 3
+D) 4
+**Javоб: C**
+
+**56.** =IF(5>3;"Ha";"Yo‘q") natijasi:
+A) Ha
+B) Yo‘q
+C) 5
+D) 3
+**Javоб: A**
+
+**57.** AND funksiyasi qachon TRUE qaytaradi?
+A) Kamida bittasi rost bo‘lsa
+B) Hammasi rost bo‘lsa
+C) Hammasi yolg‘on bo‘lsa
+D) Har doim
+**Javоб: B**
+
+**58.** OR funksiyasi qachon TRUE qaytaradi?
+A) Hammasi yolg‘on bo‘lsa
+B) Kamida bittasi rost bo‘lsa
+C) Faqat bittasi rost bo‘lsa
+D) Har doim
+**Javоб: B**
+
+**59.** NOT funksiyasi vazifasi:
+A) Shartni teskarisiga o‘zgartiradi
+B) Qo‘shadi
+C) Ayiradi
+D) Sanaydi
+**Javоб: A**
+
+**60.** Mantiqiy funksiyalar asosan nima uchun ishlatiladi?
+A) Shartlarni tekshirish uchun
+B) Grafik yaratish uchun
+C) Matn yozish uchun
+D) Fayl saqlash uchun
+**Javоб: A**
+
+---
+
+# 7-MAVZU: Matematik funksiyalar (61–70 test)
+
+**61.** SUM funksiyasi nima qiladi?
+A) O‘rtacha hisoblaydi
+B) Yig‘indi hisoblaydi
+C) Maksimum topadi
+D) Minimum topadi
+**Javоб: B**
+
+**62.** PRODUCT funksiyasi nima qiladi?
+A) Ko‘paytma hisoblaydi
+B) Yig‘adi
+C) Bo‘ladi
+D) Taqqoslaydi
+**Javоб: A**
+
+**63.** SQRT funksiyasi vazifasi:
+A) Kvadrat ildiz topish
+B) Kvadratga oshirish
+C) Foiz hisoblash
+D) Yig‘ish
+**Javоб: A**
+
+**64.** ABS funksiyasi nima qiladi?
+A) Musbat qiymat qaytaradi
+B) Manfiy qiladi
+C) Yig‘adi
+D) Bo‘ladi
+**Javоб: A**
+
+**65.** POWER funksiyasi nima uchun ishlatiladi?
+A) Darajaga oshirish
+B) Kvadrat ildiz olish
+C) Bo‘lish
+D) Qo‘shish
+**Javоб: A**
+
+**66.** MOD funksiyasi nimani topadi?
+A) Qoldiqni
+B) Yig‘indini
+C) O‘rtachani
+D) Maksimumni
+**Javоб: A**
+
+**67.** ROUND funksiyasi nima qiladi?
+A) Yaxlitlaydi
+B) O‘chiradi
+C) Nusxalaydi
+D) Birlashtiradi
+**Javоб: A**
+
+**68.** INT funksiyasi vazifasi:
+A) Butun qismini qaytaradi
+B) Kasr qismini qaytaradi
+C) Matn yaratadi
+D) Grafik chizadi
+**Javоб: A**
+
+**69.** PI() funksiyasi nimani qaytaradi?
+A) 2.71
+B) 1.41
+C) 3.14
+D) 9.81
+**Javоб: C**
+
+**70.** RAND() funksiyasi nima hosil qiladi?
+A) Tasodifiy son
+B) Matn
+C) Formula
+D) Diagramma
+**Javоб: A**
+
+---
+
+# 8-MAVZU: Statistik funksiyalar (71–80 test)
+
+**71.** AVERAGE funksiyasi nima qiladi?
+A) Maksimum topadi
+B) Minimum topadi
+C) O‘rtacha qiymat topadi
+D) Sanaydi
+**Javоб: C**
+
+**72.** COUNT funksiyasi vazifasi:
+A) Sonli kataklarni sanash
+B) Matnlarni sanash
+C) Diagramma yaratish
+D) O‘rtacha topish
+**Javоб: A**
+
+**73.** MAX funksiyasi nima qiladi?
+A) Eng kichik qiymatni topadi
+B) Eng katta qiymatni topadi
+C) O‘rtacha topadi
+D) Sanaydi
+**Javоб: B**
+
+**74.** MIN funksiyasi nima qiladi?
+A) Eng katta qiymatni topadi
+B) Eng kichik qiymatni topadi
+C) Sanaydi
+D) Qo‘shadi
+**Javоб: B**
+
+**75.** MEDIAN funksiyasi nimani topadi?
+A) Medianani
+B) Modani
+C) Maksimumni
+D) Minimumni
+**Javоб: A**
+
+**76.** MODE funksiyasi nimani aniqlaydi?
+A) Eng ko‘p uchraydigan qiymatni
+B) O‘rtachani
+C) Minimumni
+D) Maksimumni
+**Javоб: A**
+
+**77.** Statistik funksiyalar nima uchun ishlatiladi?
+A) Ma'lumotlarni tahlil qilish uchun
+B) Grafik chizish uchun
+C) Matn yozish uchun
+D) Fayl saqlash uchun
+**Jавоб: A**
+
+**78.** COUNTA funksiyasi nima qiladi?
+A) Bo‘sh bo‘lmagan kataklarni sanaydi
+B) Faqat sonlarni sanaydi
+C) Faqat matnlarni sanaydi
+D) Diagramma yaratadi
+**Jавоб: A**
+
+**79.** STDEV funksiyasi nimani hisoblaydi?
+A) Standart og‘ishni
+B) Yig‘indini
+C) Maksimumni
+D) Medianani
+**Jавоб: A**
+
+**80.** VAR funksiyasi nimani hisoblaydi?
+A) Dispersiyani
+B) Medianani
+C) Modani
+D) Yig‘indini
+**Jавоб: A**
+
+---
+
+# 9-MAVZU: MS Excel yordamida masalalar yechish (81–90 test)
+
+**81.** Excelda tenglamalarni yechish uchun qaysi vosita ishlatiladi?
+A) Goal Seek
+B) Paint
+C) Filter
+D) Zoom
+**Javоб: A**
+
+**82.** Goal Seek qaysi menyuda joylashgan?
+A) Data
+B) View
+C) Home
+D) Insert
+**Jавоб: A**
+
+**83.** Excel moliyaviy hisob-kitoblar uchun ishlatiladimi?
+A) Yo‘q
+B) Ha
+C) Faqat qisman
+D) Faqat internetda
+**Jавоб: B**
+
+**84.** Diagrammalar nima uchun ishlatiladi?
+A) Ma'lumotlarni vizual ko‘rsatish uchun
+B) Fayl saqlash uchun
+C) Matn yozish uchun
+D) Dastur tuzish uchun
+**Jавоб: A**
+
+**85.** Excelda foiz hisoblash mumkinmi?
+A) Yo‘q
+B) Ha
+C) Faqat Excel 2010 da
+D) Faqat formulalarsiz
+**Jавоб: B**
+
+**86.** Solver vositasi nima uchun ishlatiladi?
+A) Optimallashtirish masalalari uchun
+B) Matn yozish uchun
+C) Grafik yaratish uchun
+D) Chop etish uchun
+**Jавоб: A**
+
+**87.** Excel muhandislik hisob-kitoblarida qo‘llaniladimi?
+A) Yo‘q
+B) Ha
+C) Juda kam
+D) Faqat internet orqali
+**Jавоб: B**
+
+**88.** Diagrammaning eng keng tarqalgan turi:
+A) Column Chart
+B) Notepad
+C) Paint
+D) WordArt
+**Jавоб: A**
+
+**89.** Excelda matematik model yaratish mumkinmi?
+A) Yo‘q
+B) Ha
+C) Faqat Accessda
+D) Faqat Wordda
+**Jавоб: B**
+
+**90.** Excelning asosiy afzalligi:
+A) Hisob-kitoblarni avtomatlashtirish
+B) Video montaj qilish
+C) Audio yozish
+D) Antivirus vazifasi
+**Javоб: A**
+
+---
+
+# 10-MAVZU: Excel bo‘yicha umumlashtiruvchi dars (91–100 test)
+
+**91.** Excel qaysi dastur paketiga kiradi?
+A) Adobe
+B) Microsoft Office
+C) Corel
+D) AutoCAD
+**Jавоб: B**
+
+**92.** Excelda yangi fayl yaratish tugmasi:
+A) New
+B) Open
+C) Save
+D) Print
+**Jавоб: A**
+
+**93.** Excel faylini saqlash uchun:
+A) Ctrl+S
+B) Ctrl+P
+C) Ctrl+N
+D) Ctrl+O
+**Jавоб: A**
+
+**94.** Excelda diagramma yaratish menyusi:
+A) Insert
+B) Review
+C) View
+D) Help
+**Jавоб: A**
+
+**95.** Kataklar guruhi nima deyiladi?
+A) Range
+B) Sheet
+C) Cell
+D) Book
+**Jавоб: A**
+
+**96.** Excelda filtr qo‘llash qaysi menyuda?
+A) Data
+B) Home
+C) View
+D) Insert
+**Jавоб: A**
+
+**97.** Excelda saralash nima uchun kerak?
+A) Ma'lumotlarni tartiblash uchun
+B) O‘chirish uchun
+C) Nusxalash uchun
+D) Chop etish uchun
+**Jавоб: A**
+
+**98.** Excelda shartli formatlash nima uchun ishlatiladi?
+A) Ma'lumotlarni ajratib ko‘rsatish uchun
+B) Fayl saqlash uchun
+C) Diagramma yaratish uchun
+D) Chop etish uchun
+**Jавоб: A**
+
+**99.** Excel elektron jadval dasturimi?
+A) Yo‘q
+B) Ha
+C) Qisman
+D) Faqat eski versiyalarda
+**Jавоб: B**
+
+**100.** Excelning asosiy vazifasi:
+A) Ma'lumotlarni saqlash va hisoblash
+B) Video montaj qilish
+C) Antivirus vazifasi
+D) Operatsion tizim yaratish
+**Jавоб: A**
+
+---
+
+# MA'LUMOTLAR OMBORI (MS ACCESS)
+
+# 11-MAVZU: Ma'lumotlar ombori haqida tushuncha (101–110 test)
+
+**101.** Ma'lumotlar ombori nima?
+
+A) Grafik muharrir
+
+B) Ma'lumotlarni saqlash va boshqarish tizimi
+
+C) Operatsion tizim
+
+D) Antivirus
+
+**Javоб: B**
+
+**102.** Ma'lumotlar omborining asosiy vazifasi:
+
+A) Ovoz yozish
+
+B) Ma'lumotlarni saqlash
+
+C) Video montaj qilish
+
+D) Dastur tuzish
+
+**Jавоб: B**
+
+**103.** Database so‘zining o‘zbekcha ma'nosi:
+
+A) Elektron jadval
+
+B) Ma'lumotlar ombori
+
+C) Fayl tizimi
+
+D) Tarmoq
+
+**Javоб: B**
+
+**104.** Ma'lumotlar modeli nima?
+
+A) Ma'lumotlarni tashkil etish usuli
+
+B) Grafik shakl
+
+C) Dastur kodi
+
+D) Operatsion tizim
+
+**Javоб: A**
+
+**105.** Eng keng tarqalgan ma'lumotlar modeli:
+
+A) Ierarxik
+
+B) Tarmoqli
+
+C) Reliatsion
+
+D) Grafik
+
+**Javоб: C**
+
+**106.** Reliatsion model asoschisi:
+
+A) Bill Gates
+
+B) Edgar Codd
+
+C) Steve Jobs
+
+D) Dennis Ritchie
+
+**Javоб: B**
+
+**107.** Jadval nima?
+
+A) Ma'lumotlar to‘plami
+
+B) Grafik
+
+C) Hisobot
+
+D) Forma
+
+**Javоб: A**
+
+**108.** Ma'lumotlar omborida satr nima deyiladi?
+
+A) Maydon
+
+B) Yozuv
+
+C) Kalit
+
+D) Forma
+
+**Jавоб: B**
+
+**109.** Ma'lumotlar omborida ustun nima deyiladi?
+
+A) Yozuv
+
+B) So‘rov
+
+C) Maydon
+
+D) Hisobot
+
+**Jавоб: C**
+
+**110.** Ma'lumotlar omboridan foydalanishning afzalligi:
+
+A) Takroriy ma'lumotlarni kamaytiradi
+
+B) Xotirani buzadi
+
+C) Virus yaratadi
+
+D) Grafik chizadi
+
+**Jавоб: A**
+
+---
+
+# 12-MAVZU: Ma'lumotlar omborini boshqarish tizimlari (111–120 test)
+
+**111.** MBBT nimaning qisqartmasi?
+
+A) Ma'lumotlar Bazasi Boshqaruv Tizimi
+
+B) Markaziy Boshqaruv Tizimi
+
+C) Matematik Boshqaruv Tizimi
+
+D) Mobil Boshqaruv Tizimi
+
+**Jавоб: A**
+
+**112.** MBBTning vazifasi:
+
+A) Ma'lumotlarni boshqarish
+
+B) Grafik yaratish
+
+C) Video montaj qilish
+
+D) Antivirus vazifasi
+
+**Jавоб: A**
+
+**113.** Quyidagilardan qaysi biri MBBT hisoblanadi?
+
+A) Paint
+
+B) MS Access
+
+C) Word
+
+D) PowerPoint
+
+**Jавоб: B**
+
+**114.** MySQL nima?
+
+A) Grafik muharrir
+
+B) MBBT
+
+C) Brauzer
+
+D) Antivirus
+
+**Jавоб: B**
+
+**115.** Oracle nima?
+
+A) O‘yin
+
+B) MBBT
+
+C) Matn muharriri
+
+D) Jadval protsessori
+
+**Jавоб: B**
+
+**116.** SQL nimaning qisqartmasi?
+
+A) Structured Query Language
+
+B) Standard Question Language
+
+C) System Query Logic
+
+D) Simple Query Level
+
+**Jавоб: A**
+
+**117.** SQL nima uchun ishlatiladi?
+
+A) Ma'lumotlar bilan ishlash uchun
+
+B) Video montaj qilish uchun
+
+C) Rasm chizish uchun
+
+D) Audio yozish uchun
+
+**Jавоб: A**
+
+**118.** Server MBBTga misol:
+
+A) Oracle
+
+B) Paint
+
+C) Excel
+
+D) Word
+
+**Jавоб: A**
+
+**119.** Desktop MBBTga misol:
+
+A) MS Access
+
+B) Oracle
+
+C) PostgreSQL
+
+D) MySQL
+
+**Jавоб: A**
+
+**120.** MBBT foydalanuvchiga nima beradi?
+
+A) Ma'lumotlarni boshqarish imkonini
+
+B) Grafik yaratishni
+
+C) Video montajni
+
+D) Antivirusni
+
+**Jавоб: A**
+
+---
+
+# 13-MAVZU: MS Access dasturining asosiy elementlari va maydonlar xususiyati (121–130 test)
+
+**121.** MS Access qaysi kompaniya mahsuloti?
+
+A) Google
+
+B) Microsoft
+
+C) Apple
+
+D) Oracle
+
+**Jавоб: B**
+
+**122.** Accessda jadval qanday nomlanadi?
+
+A) Table
+
+B) Form
+
+C) Report
+
+D) Query
+
+**Jавоб: A**
+
+**123.** Accessda so‘rov qanday nomlanadi?
+
+A) Table
+
+B) Query
+
+C) Form
+
+D) Macro
+
+**Jавоб: B**
+
+**124.** Accessda hisobot obyekti:
+
+A) Query
+
+B) Report
+
+C) Table
+
+D) Field
+
+**Jавоб: B**
+
+**125.** Maydon turi "Text" nima saqlaydi?
+
+A) Matn
+
+B) Rasm
+
+C) Video
+
+D) Formula
+
+**Jавоб: A**
+
+**126.** Number maydoni nima saqlaydi?
+
+A) Sonlar
+
+B) Rasmlar
+
+C) Ovozlar
+
+D) Havolalar
+
+**Jавоб: A**
+
+**127.** Date/Time maydoni nima uchun?
+
+A) Sana va vaqt
+
+B) Matn
+
+C) Grafik
+
+D) Rasm
+
+**Jавоб: A**
+
+**128.** Primary Key nima?
+
+A) Asosiy kalit
+
+B) Hisobot
+
+C) Forma
+
+D) So‘rov
+
+**Jавоб: A**
+
+**129.** Maydon uzunligini belgilovchi xossa:
+
+A) Field Size
+
+B) Caption
+
+C) Default Value
+
+D) Format
+
+**Jавоб: A**
+
+**130.** Access faylining kengaytmasi:
+
+A) .accdb
+
+B) .xlsx
+
+C) .pptx
+
+D) .html
+
+**Jавоб: A**
+
+---
+
+# 14-MAVZU: MS Access dasturida ma'lumotlar omborini tashkil etish (131–140 test)
+
+**131.** Yangi ma'lumotlar ombori yaratish buyrug‘i:
+
+A) New Database
+
+B) New Slide
+
+C) New Sheet
+
+D) New Form
+
+**Jавоб: A**
+
+**132.** Jadval yaratish rejimi:
+
+A) Design View
+
+B) Slide View
+
+C) Print View
+
+D) Web View
+
+**Jавоб: A**
+
+**133.** Design View nima uchun ishlatiladi?
+
+A) Jadval tuzilmasini yaratish
+
+B) Chop etish
+
+C) Grafik chizish
+
+D) Ovoz yozish
+
+**Jавоб: A**
+
+**134.** Datasheet View nima uchun xizmat qiladi?
+
+A) Ma'lumot kiritish uchun
+
+B) Grafik yaratish uchun
+
+C) Video montaj uchun
+
+D) Audio yozish uchun
+
+**Jавоб: A**
+
+**135.** Jadvalga yangi yozuv qo‘shish mumkinmi?
+
+A) Yo‘q
+
+B) Ha
+
+C) Faqat SQL orqali
+
+D) Faqat hisobotda
+
+**Jавоб: B**
+
+**136.** Accessda ma'lumotlarni saqlashning asosiy obyekti:
+
+A) Table
+
+B) Form
+
+C) Report
+
+D) Macro
+
+**Jавоб: A**
+
+**137.** Jadval yaratishda birinchi navbatda nima belgilanadi?
+
+A) Maydonlar
+
+B) Printer
+
+C) Diagramma
+
+D) Audio
+
+**Jавоб: A**
+
+**138.** Jadval nomi takrorlanishi mumkinmi?
+
+A) Ha
+
+B) Yo‘q
+
+C) Ba'zan
+
+D) Faqat bitta marta
+
+**Jавоб: B**
+
+**139.** Accessda ma'lumotlar qayerda saqlanadi?
+
+A) Jadvallarda
+
+B) Rasmlarda
+
+C) Formada
+
+D) Hisobotda
+
+**Jавоб: A**
+
+**140.** Accessning asosiy maqsadi:
+
+A) Ma'lumotlarni boshqarish
+
+B) Grafik chizish
+
+C) O‘yin yaratish
+
+D) Video montaj
+
+**Jавоб: A**
+
+---
+
+# 15-MAVZU: MS Accessda jadvallarni o‘zaro bog‘lash (141–150 test)
+
+**141.** Jadvallar orasidagi bog‘lanish nima deyiladi?
+
+A) Relationship
+
+B) Connection
+
+C) Query
+
+D) Macro
+
+**Jавоб: A**
+
+**142.** Birga-bir bog‘lanish inglizcha:
+
+A) One-to-One
+
+B) One-to-Many
+
+C) Many-to-Many
+
+D) Many-to-One
+
+**Jавоб: A**
+
+**143.** Eng ko‘p ishlatiladigan bog‘lanish:
+
+A) One-to-Many
+
+B) One-to-One
+
+C) Many-to-Many
+
+D) None
+
+**Jавоб: A**
+
+**144.** Foreign Key nima?
+
+A) Tashqi kalit
+
+B) Asosiy kalit
+
+C) Jadval
+
+D) So‘rov
+
+**Jавоб: A**
+
+**145.** Primary Key vazifasi:
+
+A) Yozuvni noyob aniqlash
+
+B) Jadvalni o‘chirish
+
+C) Grafik yaratish
+
+D) Hisobot chiqarish
+
+**Jавоб: A**
+
+**146.** Relationship oynasi nima uchun kerak?
+
+A) Bog‘lanish yaratish
+
+B) Chop etish
+
+C) Ovoz yozish
+
+D) Video montaj
+
+**Jавоб: A**
+
+**147.** Referential Integrity nima?
+
+A) Ma'lumotlar yaxlitligi
+
+B) Jadval dizayni
+
+C) Forma yaratish
+
+D) Hisobot chiqarish
+
+**Jавоб: A**
+
+**148.** Bog‘lanishlar ma'lumotlar takrorlanishini:
+
+A) Kamaytiradi
+
+B) Oshiradi
+
+C) O‘zgartirmaydi
+
+D) Yo‘q qiladi
+
+**Jавоб: A**
+
+**149.** Bog‘lanishsiz ma'lumotlar bazasi:
+
+A) Samaradorligi past
+
+B) Juda tez
+
+C) Xavfsiz
+
+D) Grafikli
+
+**Jавоб: A**
+
+**150.** Relationship qaysi menyu orqali yaratiladi?
+
+A) Database Tools
+
+B) Home
+
+C) View
+
+D) Help
+
+**Jавоб: A**
+
+---
+
+# 16-MAVZU: MS Accessda ma'lumotlarni izlash va qayta ishlash (151–160 test)
+
+**151.** Ma'lumot qidirish uchun nima ishlatiladi?
+
+A) Find
+
+B) Print
+
+C) Save
+
+D) Zoom
+
+**Jавоб: A**
+
+**152.** Filter nima uchun ishlatiladi?
+
+A) Saralash uchun
+
+B) Grafik yaratish uchun
+
+C) Audio yozish uchun
+
+D) Chop etish uchun
+
+**Jавоб: A**
+
+**153.** So‘rov (Query) nima qiladi?
+
+A) Kerakli ma'lumotlarni tanlaydi
+
+B) Grafik yaratadi
+
+C) Video montaj qiladi
+
+D) Ovoz yozadi
+
+**Jавоб: A**
+
+**154.** Select Query vazifasi:
+
+A) Ma'lumotlarni tanlash
+
+B) O‘chirish
+
+C) Jadval yaratish
+
+D) Bog‘lash
+
+**Jавоб: A**
+
+**155.** Sort nima uchun ishlatiladi?
+
+A) Tartiblash
+
+B) O‘chirish
+
+C) Qo‘shish
+
+D) Nusxalash
+
+**Jавоб: A**
+
+**156.** Ascending tartiblash:
+
+A) O‘sish tartibida
+
+B) Kamayish tartibida
+
+C) Tasodifiy
+
+D) Aralash
+
+**Jавоб: A**
+
+**157.** Descending tartiblash:
+
+A) Kamayish tartibida
+
+B) O‘sish tartibida
+
+C) Alifbo tartibida
+
+D) Tasodifiy
+
+**Jавоб: A**
+
+**158.** Query Design nima uchun?
+
+A) So‘rov yaratish
+
+B) Jadval yaratish
+
+C) Hisobot chiqarish
+
+D) Forma yaratish
+
+**Jавоб: A**
+
+**159.** Criteria qatori nima uchun ishlatiladi?
+
+A) Shart berish uchun
+
+B) Chop etish uchun
+
+C) Ovoz yozish uchun
+
+D) Grafik yaratish uchun
+
+**Jавоб: A**
+
+**160.** Accessda ma'lumotlarni qayta ishlash vositasi:
+
+A) Query
+
+B) Paint
+
+C) Notepad
+
+D) WordArt
+
+**Jавоб: A**
+
+---
+
+# 17-MAVZU: Formalardan foydalanish (161–170 test)
+
+**161.** Forma nima?
+
+A) Ma'lumot kiritish oynasi
+
+B) Grafik
+
+C) Jadval
+
+D) Tarmoq
+
+**Jавоб: A**
+
+**162.** Formaning asosiy vazifasi:
+
+A) Ma'lumot kiritish va ko‘rish
+
+B) Video montaj
+
+C) Audio yozish
+
+D) O‘yin yaratish
+
+**Jавоб: A**
+
+**163.** Forma yaratish ustasi:
+
+A) Form Wizard
+
+B) Query Wizard
+
+C) Report Wizard
+
+D) Table Wizard
+
+**Jавоб: A**
+
+**164.** Forma qaysi obyektga asoslanadi?
+
+A) Jadval yoki so‘rovga
+
+B) Printerga
+
+C) Internetga
+
+D) Audio faylga
+
+**Jавоб: A**
+
+**165.** Forma orqali ma'lumot tahrirlash mumkinmi?
+
+A) Ha
+
+B) Yo‘q
+
+C) Ba'zan
+
+D) Faqat administrator
+
+**Jавоб: A**
+
+**166.** Forma ko‘rinishi:
+
+A) Form View
+
+B) Slide View
+
+C) Print View
+
+D) Layout View
+
+**Jавоб: A**
+
+**167.** Forma foydalanuvchi uchun:
+
+A) Qulay interfeys yaratadi
+
+B) Grafik yaratadi
+
+C) Virus topadi
+
+D) Audio yozadi
+
+**Jавоб: A**
+
+**168.** Forma orqali qidirish mumkinmi?
+
+A) Ha
+
+B) Yo‘q
+
+C) Faqat SQL bilan
+
+D) Faqat hisobotda
+
+**Jавоб: A**
+
+**169.** Forma Accessning qaysi obyekti?
+
+A) Asosiy obyektlaridan biri
+
+B) Qo‘shimcha modul
+
+C) Grafik vosita
+
+D) Antivirus
+
+**Jавоб: A**
+
+**170.** Forma yaratishning afzalligi:
+
+A) Ishlashni soddalashtiradi
+
+B) Xotirani kamaytiradi
+
+C) Internetni tezlashtiradi
+
+D) Printerni boshqaradi
+
+**Jавоб: A**
+
+---
+
+# 18-MAVZU: MS Accessda matematik amallarni bajarish (171–180 test)
+
+**171.** Accessda hisoblash mumkinmi?
+
+A) Ha
+
+B) Yo‘q
+
+C) Faqat Excelda
+
+D) Faqat SQL Serverda
+
+**Jавоб: A**
+
+**172.** Hisoblangan maydon nima?
+
+A) Calculated Field
+
+B) Data Field
+
+C) Text Field
+
+D) Key Field
+
+**Jавоб: A**
+
+**173.** Accessda yig‘indi hisoblash funksiyasi:
+
+A) Sum
+
+B) Max
+
+C) Min
+
+D) Count
+
+**Jавоб: A**
+
+**174.** O‘rtacha qiymat funksiyasi:
+
+A) Average
+
+B) Count
+
+C) Len
+
+D) Date
+
+**Jавоб: A**
+
+**175.** Eng katta qiymatni topuvchi funksiya:
+
+A) Max
+
+B) Min
+
+C) Avg
+
+D) Sum
+
+**Jавоб: A**
+
+**176.** Eng kichik qiymatni topuvchi funksiya:
+
+A) Min
+
+B) Max
+
+C) Sum
+
+D) Count
+
+**Jавоб: A**
+
+**177.** Count funksiyasi nima qiladi?
+
+A) Yozuvlarni sanaydi
+
+B) Qo‘shadi
+
+C) Ayiradi
+
+D) Ko‘paytiradi
+
+**Jавоб: A**
+
+**178.** Matematik amallar ko‘pincha qayerda bajariladi?
+
+A) Queryda
+
+B) Paintda
+
+C) Browserda
+
+D) Wordda
+
+**Jавоб: A**
+
+**179.** Accessda formulalar qo‘llash mumkinmi?
+
+A) Ha
+
+B) Yo‘q
+
+C) Faqat Excelda
+
+D) Faqat Wordda
+
+**Jавоб: A**
+
+**180.** Accessning matematik imkoniyatlari nimaga xizmat qiladi?
+
+A) Tahlil va hisob-kitoblarga
+
+B) Video montajga
+
+C) Grafik dizaynga
+
+D) Antivirus yaratishga
+
+**Jавоб: A**
+
+---
+
+# 19-MAVZU: Delphi muhitida ilovalar yaratish (181–190 test)
+
+**181.** Delphi qanday dasturlash muhiti hisoblanadi?
+A) IDE
+B) DBMS
+C) OS
+D) Browser
+**Javоб: A**
+
+**182.** Delphi qaysi dasturlash tiliga asoslangan?
+A) Java
+B) Pascal
+C) Python
+D) C#
+**Javоб: B**
+
+**183.** Delphi muhitining asosiy afzalligi:
+A) Vizual dasturlash
+B) Video montaj
+C) Grafik dizayn
+D) Ovoz yozish
+**Javоб: A**
+
+**184.** Delphi dasturida yaratiladigan loyiha nima deyiladi?
+A) Application
+B) Database
+C) Table
+D) Query
+**Javоб: A**
+
+**185.** Delphi yordamida asosan nima yaratiladi?
+A) Windows ilovalari
+B) Antiviruslar
+C) Operatsion tizimlar
+D) Brauzerlar
+**Javоб: A**
+
+**186.** Delphi muhitida forma nima?
+A) Ilova oynasi
+B) Jadval
+C) Hisobot
+D) Grafik
+**Javоб: A**
+
+**187.** Delphi dasturida komponentlar qayerdan olinadi?
+A) Component Palette
+B) Menu Bar
+C) Status Bar
+D) Title Bar
+**Javоб: A**
+
+**188.** Delphi RAD nimani anglatadi?
+A) Rapid Application Development
+B) Random Access Device
+C) Rapid Access Data
+D) Real Application Design
+**Javоб: A**
+
+**189.** Delphi muhiti qaysi kompaniya tomonidan yaratilgan?
+A) Microsoft
+B) Borland
+C) Google
+D) Oracle
+**Javоб: B**
+
+**190.** Delphi loyihasi saqlanadigan asosiy fayl:
+A) .dpr
+B) .docx
+C) .xlsx
+D) .pptx
+**Jавоб: A**
+
+---
+
+# 20-MAVZU: Delphi dasturlash muhiti (191–200 test)
+
+**191.** Delphi ishga tushganda birinchi ochiladigan oyna:
+A) Form1
+B) Query1
+C) Table1
+D) Report1
+**Javоб: A**
+
+**192.** Object Inspector nima uchun ishlatiladi?
+A) Xossalarni sozlash uchun
+B) Fayl saqlash uchun
+C) Grafik chizish uchun
+D) Ovoz yozish uchun
+**Javоб: A**
+
+**193.** Object TreeView nima ko‘rsatadi?
+A) Obyektlar iyerarxiyasini
+B) Grafiklarni
+C) Hisobotlarni
+D) Fayllarni
+**Javоб: A**
+
+**194.** Delphi kod yoziladigan oynasi:
+A) Code Editor
+B) Form Designer
+C) Object Inspector
+D) Menu Bar
+**Javоб: A**
+
+**195.** F9 tugmasining vazifasi:
+A) Loyihani ishga tushirish
+B) Saqlash
+C) O‘chirish
+D) Nusxalash
+**Javоб: A**
+
+**196.** Ctrl+S nima qiladi?
+A) Saqlaydi
+B) Ishga tushiradi
+C) Yopadi
+D) Nusxalaydi
+**Javоб: A**
+
+**197.** Delphi interfeysining asosiy qismi:
+A) Form Designer
+B) Paint
+C) Excel
+D) Access
+**Javоб: A**
+
+**198.** Komponent nima?
+A) Tayyor boshqaruv elementi
+B) Operatsion tizim
+C) Jadval
+D) Ma'lumotlar ombori
+**Jавоб: A**
+
+**199.** Delphi muhiti qaysi dasturlash turiga kiradi?
+A) Vizual dasturlash
+B) Mashina tili
+C) Assembler
+D) Tarmoq dasturlash
+**Javоб: A**
+
+**200.** Delphi loyihasi ishga tushirilganda nima hosil bo‘ladi?
+A) EXE fayl
+B) DOC fayl
+C) TXT fayl
+D) JPG fayl
+**Javоб: A**
+
+---
+
+# 21-MAVZU: Ilova va uning oynasi (201–210 test)
+
+**201.** Delphi ilovasining asosiy oynasi nima?
+A) Form
+B) Table
+C) Query
+D) Report
+**Javоб: A**
+
+**202.** Formaning nomini belgilovchi xossa:
+A) Name
+B) Width
+C) Height
+D) Color
+**Jавоб: A**
+
+**203.** Forma sarlavhasini belgilovchi xossa:
+A) Caption
+B) Name
+C) Text
+D) Value
+**Jавоб: A**
+
+**204.** Formaning kengligini belgilovchi xossa:
+A) Width
+B) Height
+C) Left
+D) Top
+**Jавоб: A**
+
+**205.** Formaning balandligini belgilovchi xossa:
+A) Width
+B) Height
+C) Name
+D) Caption
+**Jавоб: B**
+
+**206.** Forma fon rangini o‘zgartiruvchi xossa:
+A) Color
+B) Font
+C) Size
+D) Style
+**Jавоб: A**
+
+**207.** Formani markazga joylashtirish uchun:
+A) Position
+B) Caption
+C) Width
+D) Left
+**Jавоб: A**
+
+**208.** Delphi ilovasining oynasi qaysi komponent?
+A) Form
+B) Button
+C) Label
+D) Edit
+**Jавоб: A**
+
+**209.** Formaning chap koordinatasi qaysi xossa?
+A) Left
+B) Right
+C) Width
+D) Height
+**Jавоб: A**
+
+**210.** Formaning yuqori koordinatasi:
+A) Top
+B) Left
+C) Width
+D) Height
+**Jавоб: A**
+
+---
+
+# 22-MAVZU: Boshqarish tugmasi (211–220 test)
+
+**211.** Delphi tugma komponentasi:
+A) Button
+B) Edit
+C) Label
+D) Memo
+**Jавоб: A**
+
+**212.** Tugma ustidagi yozuv qaysi xossada saqlanadi?
+A) Caption
+B) Name
+C) Width
+D) Height
+**Jавоб: A**
+
+**213.** Tugma bosilganda ishlovchi hodisa:
+A) OnClick
+B) OnCreate
+C) OnShow
+D) OnClose
+**Jавоб: A**
+
+**214.** Button komponentasi vazifasi:
+A) Buyruq bajarish
+B) Matn kiritish
+C) Grafik chizish
+D) Jadval yaratish
+**Jавоб: A**
+
+**215.** Tugma nomi odatda qanday yoziladi?
+A) Button1
+B) Form1
+C) Edit1
+D) Memo1
+**Jавоб: A**
+
+**216.** Tugma yordamida ilovani yopish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat administrator
+D) Faqat serverda
+**Jавоб: A**
+
+**217.** Tugmaning o‘lchami qaysi xossalar bilan belgilanadi?
+A) Width va Height
+B) Top va Left
+C) Color va Font
+D) Caption va Name
+**Jавоб: A**
+
+**218.** Tugmaning rangini o‘zgartirish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat kod bilan
+D) Faqat Windows 11 da
+**Jавоб: A**
+
+**219.** Button qaysi obyekt turiga kiradi?
+A) Boshqaruv elementi
+B) Jadval
+C) Hisobot
+D) So‘rov
+**Jавоб: A**
+
+**220.** Button komponentasi qayerdan olinadi?
+A) Component Palette
+B) Status Bar
+C) Menu Bar
+D) Code Editor
+**Jавоб: A**
+
+---
+
+# 23-MAVZU: ShowMessage oynasi (221–230 test)
+
+**221.** ShowMessage nima?
+A) Xabar chiqaruvchi protsedura
+B) Jadval
+C) Forma
+D) Grafik
+**Jавоб: A**
+
+**222.** ShowMessage qayerda qo‘llaniladi?
+A) OnClick hodisasida
+B) Faqat Formada
+C) Accessda
+D) Wordda
+**Jавоб: A**
+
+**223.** ShowMessage('Salom'); natijasi:
+A) Xabar oynasi chiqadi
+B) Forma yopiladi
+C) Jadval yaratiladi
+D) Dastur to‘xtaydi
+**Jавоб: A**
+
+**224.** ShowMessage qanday ma'lumot chiqaradi?
+A) Matn
+B) Grafik
+C) Video
+D) Audio
+**Jавоб: A**
+
+**225.** ShowMessage oynasida standart tugma:
+A) OK
+B) Cancel
+C) Retry
+D) Ignore
+**Jавоб: A**
+
+**226.** IntToStr funksiyasi nima qiladi?
+A) Sonni matnga aylantiradi
+B) Matnni songa aylantiradi
+C) Matnni o‘chiradi
+D) Sonni bo‘ladi
+**Jавоб: A**
+
+**227.** ShowMessage yordamida natijani ko‘rsatish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat matnni
+D) Faqat grafikni
+**Jавоб: A**
+
+**228.** ShowMessage protsedurasi qaysi modulda joylashgan?
+A) Dialogs
+B) Forms
+C) Classes
+D) Graphics
+**Jавоб: A**
+
+**229.** ShowMessage oynasi yopilgandan keyin dastur:
+A) Davom etadi
+B) O‘chadi
+C) Qayta yuklanadi
+D) Muzlaydi
+**Jавоб: A**
+
+**230.** ShowMessage dastur foydalanuvchisiga nima beradi?
+A) Axborot chiqaradi
+B) Fayl yaratadi
+C) Grafik chizadi
+D) Audio yozadi
+**Jавоб: A**
+
+---
+
+# 24-MAVZU: Ilova oynasiga ma'lumot joylash (231–240 test)
+
+**231.** Delphi dasturida matn chiqarish uchun qaysi komponent ishlatiladi?
+A) Label
+B) Button
+C) Edit
+D) Timer
+**Jавоб: A**
+
+**232.** Label komponentasining vazifasi:
+A) Matn ko‘rsatish
+B) Matn kiritish
+C) Grafik chizish
+D) Oyna yopish
+**Jавоб: A**
+
+**233.** Labeldagi matn qaysi xossada saqlanadi?
+A) Caption
+B) Name
+C) Color
+D) Visible
+**Jавоб: A**
+
+**234.** Label komponentasida shriftni o‘zgartirish qaysi xossa orqali amalga oshiriladi?
+A) Font
+B) Width
+C) Height
+D) Top
+**Jавоб: A**
+
+**235.** Label komponentasi foydalanuvchidan ma'lumot qabul qiladimi?
+A) Yo‘q
+B) Ha
+C) Ba'zan
+D) Faqat kod orqali
+**Jавоб: A**
+
+**236.** Forma oynasiga bir nechta Label joylashtirish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat 2 ta
+D) Faqat 10 ta
+**Jавоб: A**
+
+**237.** Labelning rangini o‘zgartirish uchun qaysi xossa ishlatiladi?
+A) Color
+B) Left
+C) Top
+D) Name
+**Jавоб: A**
+
+**238.** Label komponentasi qayerdan olinadi?
+A) Standard panelidan
+B) Database panelidan
+C) Win32 panelidan
+D) Internet panelidan
+**Jавоб: A**
+
+**239.** Label matni dastur ishlash jarayonida o‘zgartirilishi mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat administrator
+D) Faqat kompilyatsiyadan oldin
+**Jавоб: A**
+
+**240.** Label asosan nima uchun ishlatiladi?
+A) Axborot ko‘rsatish uchun
+B) Ma'lumot saqlash uchun
+C) Grafik chizish uchun
+D) Hisobot yaratish uchun
+**Jавоб: A**
+
+---
+
+# 25-MAVZU: Boshqarish obyektlarining faolligi va ko‘rinmasligi (241–250 test)
+
+**241.** Obyektning ko‘rinishini boshqaruvchi xossa:
+A) Visible
+B) Enabled
+C) Caption
+D) Font
+**Jавоб: A**
+
+**242.** Visible=False bo‘lsa nima yuz beradi?
+A) Obyekt yashiriladi
+B) Obyekt o‘chadi
+C) Obyekt kattalashadi
+D) Obyekt rangsiz bo‘ladi
+**Jавоб: A**
+
+**243.** Enabled xossasi nima uchun ishlatiladi?
+
+A) Faollikni boshqarish uchun
+
+B) Rangni o‘zgartirish uchun
+
+C) Shriftni o‘zgartirish uchun
+
+D) O‘lchamni o‘zgartirish uchun
+
+**Jавоб: A**
+
+**244.** Enabled=False bo‘lsa:
+
+A) Obyekt faol bo‘lmaydi
+
+B) Obyekt yashiriladi
+
+C) Obyekt o‘chadi
+
+D) Obyekt nusxalanadi
+
+**Javоб: A**
+
+**245.** Visible xossasi qanday turga kiradi?
+
+A) Mantiqiy (Boolean)
+
+B) Matnli
+
+C) Sonli
+
+D) Grafik
+
+**Jавоб: A**
+
+**246.** Enabled xossasining qiymatlari:
+
+A) True va False
+
+B) 0 va 1
+
+C) Yes va No
+
+D) On va Off
+
+**Jавоб: A**
+
+**247.** Tugmani vaqtincha ishlatib bo‘lmaydigan qilish uchun:
+
+A) Enabled=False
+
+B) Visible=False
+
+C) Caption=''
+
+D) Color=clWhite
+
+**Jавоб: A**
+
+**248.** Obyektni foydalanuvchidan yashirish uchun:
+
+A) Visible=False
+
+B) Enabled=False
+
+C) Caption=False
+
+D) Width=False
+
+**Jавоб: A**
+
+**249.** Visible=True nimani bildiradi?
+
+A) Obyekt ko‘rinadi
+
+B) Obyekt yashirin
+
+C) Obyekt o‘chadi
+
+D) Obyekt bloklanadi
+
+**Jавоб: A**
+
+**250.** Enabled=True nimani bildiradi?
+
+A) Obyekt faol
+
+B) Obyekt yashirin
+
+C) Obyekt o‘chirilgan
+
+D) Obyekt bloklangan
+
+**Jавоб: A**
+
+---
+
+# 26-MAVZU: Ilovaga ma'lumotlar kiritish (251–260 test)
+
+**251.** Foydalanuvchidan matn qabul qilish uchun qaysi komponent ishlatiladi?
+A) Edit
+B) Label
+C) Shape
+D) Timer
+**Jавоб: A**
+
+**252.** Edit komponentasidagi ma'lumot qaysi xossada saqlanadi?
+A) Text
+B) Caption
+C) Value
+D) Name
+**Jавоб: A**
+
+**253.** Edit komponentasi necha qatorli matn qabul qiladi?
+A) Bir qatorli
+B) Ikki qatorli
+C) Uch qatorli
+D) Cheksiz
+**Jавоб: A**
+
+**254.** Edit1.Text nimani anglatadi?
+A) Editdagi matnni
+B) Tugmadagi yozuvni
+C) Forma nomini
+D) Oyna rangini
+**Jавоб: A**
+
+**255.** Edit komponentasining asosiy vazifasi:
+A) Ma'lumot kiritish
+B) Grafik chizish
+C) Ovoz yozish
+D) Jadval yaratish
+**Jавоб: A**
+
+**256.** Edit maydonini tozalash uchun nima qilinadi?
+A) Text := ''
+B) Caption := ''
+C) Width := 0
+D) Height := 0
+**Jавоб: A**
+
+**257.** Edit komponentasi qaysi panelda joylashgan?
+A) Standard
+B) Data Access
+C) Internet
+D) Dialogs
+**Jавоб: A**
+
+**258.** Edit maydoniga son ham kiritish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat Double
+D) Faqat Integer
+**Jавоб: A**
+
+**259.** Editdan olingan qiymat odatda qanday turda bo‘ladi?
+A) String
+B) Integer
+C) Boolean
+D) Real
+**Jавоб: A**
+
+**260.** Bir nechta satrli matn kiritish uchun qaysi komponent ishlatiladi?
+A) Memo
+B) Edit
+C) Button
+D) Label
+**Jавоб: A**
+
+---
+
+# 27-MAVZU: Ma'lumot turini o‘zgartirish (261–270 test)
+
+**261.** String turidagi ma'lumotni Integerga o‘tkazuvchi funksiya:
+A) StrToInt
+B) IntToStr
+C) FloatToStr
+D) Copy
+**Jавоб: A**
+
+**262.** IntToStr funksiyasi nima qiladi?
+A) Sonni matnga aylantiradi
+B) Matnni songa aylantiradi
+C) Sonni bo‘ladi
+D) Matnni nusxalaydi
+**Jавоб: A**
+
+**263.** Haqiqiy sonni matnga aylantirish funksiyasi:
+A) FloatToStr
+B) StrToInt
+C) Copy
+D) Delete
+**Jавоб: A**
+
+**264.** StrToFloat funksiyasi nima qiladi?
+A) Matnni haqiqiy songa aylantiradi
+B) Sonni matnga aylantiradi
+C) Matnni nusxalaydi
+D) Sonni yaxlitlaydi
+**Jавоб: A**
+
+**265.** Integer qanday ma'lumot turiga kiradi?
+A) Butun son
+B) Matn
+C) Mantiqiy
+D) Haqiqiy son
+**Jавоб: A**
+
+**266.** Real turi nimani saqlaydi?
+A) Kasr sonlarni
+B) Matnlarni
+C) Belgilarni
+D) Fayllarni
+**Jавоб: A**
+
+**267.** Boolean turining qiymatlari:
+A) True va False
+B) 0 va 1
+C) A va B
+D) Yes va No
+**Jавоб: A**
+
+**268.** Delphi dasturida sonlar bilan ishlash uchun avval nima kerak?
+A) Turga o‘tkazish
+B) Nusxalash
+C) Chizish
+D) O‘chirish
+**Jавоб: A**
+
+**269.** StrToInt('25') natijasi:
+A) 25 soni
+B) '25' matni
+C) Xato
+D) Null
+**Jавоб: A**
+
+**270.** IntToStr(100) natijasi:
+A) '100'
+B) 100
+C) True
+D) False
+**Jавоб: A**
+
+---
+
+# 28-MAVZU: Ilovalarda bayroqchalardan foydalanish (271–280 test)
+
+**271.** Bayroqcha komponentasi qanday nomlanadi?
+A) CheckBox
+B) RadioButton
+C) Edit
+D) Label
+**Jавоб: A**
+
+**272.** CheckBoxning asosiy vazifasi:
+A) Tanlash imkonini berish
+B) Matn kiritish
+C) Grafik chizish
+D) Ovoz yozish
+**Jавоб: A**
+
+**273.** CheckBoxning tanlanganligini tekshiruvchi xossa:
+A) Checked
+B) Caption
+C) Name
+D) Text
+**Jавоб: A**
+
+**274.** Checked=True nimani bildiradi?
+A) Belgilangan
+B) Belgilanmagan
+C) Yashirilgan
+D) O‘chirilgan
+**Jавоб: A**
+
+**275.** Checked=False nimani bildiradi?
+A) Belgilanmagan
+B) Belgilangan
+C) Faol
+D) Ko‘rinadigan
+**Jавоб: A**
+
+**276.** Bir nechta variantlarni tanlash kerak bo‘lsa qaysi komponent ishlatiladi?
+A) CheckBox
+B) RadioButton
+C) Label
+D) Timer
+**Jавоб: A**
+
+**277.** CheckBoxdagi yozuv qaysi xossada saqlanadi?
+A) Caption
+B) Text
+C) Value
+D) Checked
+**Jавоб: A**
+
+**278.** CheckBox qaysi panelda joylashgan?
+A) Standard
+B) Dialogs
+C) Internet
+D) Data Access
+**Jавоб: A**
+
+**279.** CheckBox foydalanuvchidan nima oladi?
+A) Tanlov
+B) Son
+C) Grafik
+D) Jadval
+**Jавоб: A**
+
+**280.** CheckBox komponentasi qaysi turdagi boshqaruv elementi?
+A) Mantiqiy tanlov elementi
+B) Grafik element
+C) Jadval elementi
+D) Hisobot elementi
+**Jавоб: A**
+
+---
+
+# 29-MAVZU: Ilovada radiotugmalar guruhidan foydalanish (281–290 test)
+
+**281.** Delphi dasturida radiotugmalar guruhi qanday nomlanadi?
+A) RadioGroup
+B) CheckBox
+C) Label
+D) Edit
+**Jавоб: A**
+
+**282.** RadioGroup komponentasining vazifasi:
+A) Bir variantni tanlash
+B) Bir nechta variantni tanlash
+C) Matn kiritish
+D) Grafik chizish
+**Jавоб: A**
+
+**283.** RadioGroup qaysi panelda joylashgan?
+A) Standard
+B) Dialogs
+C) Data Access
+D) Internet
+**Jавоб: A**
+
+**284.** RadioGroup ichidagi variantlar qayerda saqlanadi?
+A) Items
+B) Caption
+C) Text
+D) Value
+**Jавоб: A**
+
+**285.** Tanlangan element indeksini qaysi xossa qaytaradi?
+A) ItemIndex
+B) Caption
+C) Checked
+D) Name
+**Jавоб: A**
+
+**286.** ItemIndex=0 nimani bildiradi?
+A) Birinchi element tanlangan
+B) Ikkinchi element tanlangan
+C) Hech biri tanlanmagan
+D) Xato
+**Jавоб: A**
+
+**287.** RadioGroup yordamida nechta variantdan tanlash mumkin?
+A) Faqat bitta
+B) Faqat ikkita
+C) Cheksiz
+D) Uchta
+**Jавоб: A**
+
+**288.** RadioGroup komponentasi qaysi turdagi element?
+A) Tanlov elementi
+B) Grafik elementi
+C) Jadval elementi
+D) Hisobot elementi
+**Jавоб: A**
+
+**289.** RadioButton va RadioGroup o‘rtasidagi asosiy farq:
+A) RadioGroup bir nechta tugmalarni guruhlaydi
+B) Farqi yo‘q
+C) RadioButton grafik chizadi
+D) RadioGroup matn kiritadi
+**Jавоб: A**
+
+**290.** RadioGroup foydalanuvchidan nimani oladi?
+A) Tanlov
+B) Son
+C) Matn
+D) Grafik
+**Jавоб: A**
+
+---
+
+# 30-MAVZU: ListBox va ComboBox obyektlari (291–300 test)
+
+**291.** ListBox nima uchun ishlatiladi?
+A) Ro‘yxat ko‘rsatish uchun
+B) Grafik chizish uchun
+C) Jadval yaratish uchun
+D) Ovoz yozish uchun
+**Jавоб: A**
+
+**292.** ComboBox qanday komponent?
+A) Ochiluvchi ro‘yxat
+B) Tugma
+C) Forma
+D) Grafik
+**Jавоб: A**
+
+**293.** ListBox elementlari qayerda saqlanadi?
+A) Items
+B) Caption
+C) Text
+D) Name
+**Jавоб: A**
+
+**294.** ComboBoxning afzalligi:
+A) Ro‘yxatdan tanlash va matn kiritish
+B) Grafik chizish
+C) Hisobot yaratish
+D) Ovoz yozish
+**Jавоб: A**
+
+**295.** Tanlangan element indeksini qaysi xossa qaytaradi?
+A) ItemIndex
+B) Caption
+C) Checked
+D) Visible
+**Jавоб: A**
+
+**296.** ListBox bir vaqtning o‘zida nechta elementni ko‘rsatadi?
+A) Bir nechta
+B) Bitta
+C) Ikkita
+D) Uchta
+**Jавоб: A**
+
+**297.** ComboBoxning ochiluvchi qismi nima deyiladi?
+A) DropDown
+B) Button
+C) Memo
+D) Label
+**Jавоб: A**
+
+**298.** ListBox qaysi panelda joylashgan?
+A) Standard
+B) Dialogs
+C) Data Access
+D) Internet
+**Jавоб: A**
+
+**299.** ComboBox komponentasi foydalanuvchiga nima beradi?
+A) Tanlash imkoniyati
+B) Grafik imkoniyati
+C) Jadval yaratish
+D) Audio yozish
+**Jавоб: A**
+
+**300.** ListBox va ComboBoxning umumiy xususiyati:
+A) Ro‘yxat bilan ishlaydi
+B) Grafik chizadi
+C) Oyna yaratadi
+D) Fayl saqlaydi
+**Jавоб: A**
+
+---
+
+# 31-MAVZU: Memo boshqarish obyekti (301–310 test)
+
+**301.** Memo komponentasi nima uchun ishlatiladi?
+A) Ko‘p qatorli matn kiritish
+B) Tugma yaratish
+C) Grafik chizish
+D) Jadval yaratish
+**Jавоб: A**
+
+**302.** Memo va Editning asosiy farqi:
+A) Memo ko‘p qatorli
+B) Memo grafik chizadi
+C) Memo jadval yaratadi
+D) Farqi yo‘q
+**Jавоб: A**
+
+**303.** Memo matnlari qaysi xossada saqlanadi?
+A) Lines
+B) Caption
+C) Checked
+D) Width
+**Jавоб: A**
+
+**304.** Memo komponentasida matn satrlari qanday saqlanadi?
+A) Qatorlar ko‘rinishida
+B) Sonlar ko‘rinishida
+C) Grafik ko‘rinishida
+D) Jadval ko‘rinishida
+**Jавоб: A**
+
+**305.** Memo yordamida tarjima dasturi yaratish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat internet bilan
+D) Faqat serverda
+**Jавоб: A**
+
+**306.** Memo komponentasi qaysi panelda joylashgan?
+A) Standard
+B) Internet
+C) Dialogs
+D) Data Access
+**Jавоб: A**
+
+**307.** Memo matnini tozalash usuli:
+A) Memo1.Clear
+B) Memo1.Close
+C) Memo1.Delete
+D) Memo1.Hide
+**Jавоб: A**
+
+**308.** Memo foydalanuvchidan nima qabul qiladi?
+A) Katta hajmdagi matn
+B) Grafik
+C) Audio
+D) Video
+**Jавоб: A**
+
+**309.** Memo komponentasida vertikal aylantirish mavjudmi?
+A) Ha
+B) Yo‘q
+C) Faqat Windows 11 da
+D) Faqat kod bilan
+**Jавоб: A**
+
+**310.** Memo komponentasi ko‘pincha qayerda ishlatiladi?
+A) Matn muharrirlarida
+B) Grafik muharrirlarda
+C) O‘yinlarda
+D) Antiviruslarda
+**Jавоб: A**
+
+---
+
+# 32-MAVZU: Delphida grafika bilan ishlash (311–320 test)
+
+**311.** Delphi grafik chizish uchun qaysi obyekt ishlatiladi?
+A) Canvas
+B) Label
+C) Edit
+D) Memo
+**Jавоб: A**
+
+**312.** Piksel bilan ishlash xossasi:
+A) Pixels
+B) Caption
+C) Text
+D) Checked
+**Jавоб: A**
+
+**313.** Чiziq чizishni boshlash usuli:
+A) MoveTo
+B) LineTo
+C) Draw
+D) Paint
+**Jавоб: A**
+
+**314.** Чiziqni yakunlash usuli:
+A) LineTo
+B) MoveTo
+C) Pixels
+D) Canvas
+**Jавоб: A**
+
+**315.** Canvas nima?
+A) Chizish maydoni
+B) Jadval
+C) Forma
+D) Tugma
+**Jавоб: A**
+
+**316.** Delphi yordamida geometrik shakllar chizish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat plugin bilan
+D) Faqat internet orqali
+**Jавоб: A**
+
+**317.** Chiziq rangi qaysi xossa orqali belgilanadi?
+A) Pen.Color
+B) Brush.Color
+C) Font.Color
+D) Shape.Color
+**Jавоб: A**
+
+**318.** To‘ldirish rangi qaysi xossa bilan belgilanadi?
+A) Brush.Color
+B) Pen.Color
+C) Font.Color
+D) Width
+**Jавоб: A**
+
+**319.** Ellips chizish uchun qaysi metod ishlatiladi?
+A) Ellipse
+B) Circle
+C) DrawEllipse
+D) Shape
+**Jавоб: A**
+
+**320.** Delphi grafik imkoniyatlari qaysi sohada qo‘llaniladi?
+A) Vizual ilovalarda
+B) Faqat ma'lumotlar bazasida
+C) Faqat internetda
+D) Faqat audio ishlovda
+**Jавоб: A**
+
+---
+
+# 33-MAVZU: Timer obyekti va undan foydalanish (321–330 test)
+
+**321.** Timer komponentasi nima uchun ishlatiladi?
+A) Vaqt bilan bog‘liq amallar uchun
+B) Grafik chizish uchun
+C) Jadval yaratish uchun
+D) Ovoz yozish uchun
+**Jавоб: A**
+
+**322.** Timerning asosiy hodisasi:
+A) OnTimer
+B) OnClick
+C) OnShow
+D) OnCreate
+**Jавоб: A**
+
+**323.** Interval xossasi nimani bildiradi?
+A) Millisekunddagi vaqt oralig‘ini
+B) Sonlar oralig‘ini
+C) Matn uzunligini
+D) Oyna hajmini
+**Jавоб: A**
+
+**324.** 1000 interval nimani anglatadi?
+A) 1 soniya
+B) 10 soniya
+C) 100 soniya
+D) 1 daqiqa
+**Jавоб: A**
+
+**325.** Timer ishga tushishi uchun qaysi xossa True bo‘lishi kerak?
+A) Enabled
+B) Visible
+C) Checked
+D) Caption
+**Jавоб: A**
+
+**326.** Timer yordamida animatsiya yaratish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat grafik kartada
+D) Faqat serverda
+**Jавоб: A**
+
+**327.** Timer komponentasi qaysi panelda joylashgan?
+A) System
+B) Standard
+C) Dialogs
+D) Internet
+**Jавоб: A**
+
+**328.** Enabled=False bo‘lsa Timer:
+A) To‘xtaydi
+B) Tezlashadi
+C) O‘chadi
+D) Yashirinadi
+**Jавоб: A**
+
+**329.** Timerning asosiy vazifasi:
+A) Ma'lum vaqt oralig‘ida kod bajarish
+B) Grafik chizish
+C) Jadval yaratish
+D) Forma yaratish
+**Jавоб: A**
+
+**330.** Timer hodisasi takrorlanadimi?
+A) Ha
+B) Yo‘q
+C) Bir marta
+D) Tasodifiy
+**Jавоб: A**
+
+---
+
+# 34-MAVZU: Rasmga boshqa obyektlarni joylash (331–340 test)
+
+**331.** Delphi dasturida rasm joylashtirish uchun qaysi komponent ishlatiladi?
+A) Image
+B) Label
+C) Memo
+D) Edit
+**Jавоб: A**
+
+**332.** Image komponentasi qaysi panelda joylashgan?
+A) Additional
+B) Standard
+C) Dialogs
+D) Internet
+**Jавоб: A**
+
+**333.** Rasm yuklash uchun qaysi metod ishlatiladi?
+A) LoadFromFile
+B) OpenImage
+C) Import
+D) DrawFile
+**Jавоб: A**
+
+**334.** Image komponentasiga matn joylashtirish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat kodsiz
+D) Faqat Windows 10 da
+**Jавоб: A**
+
+**335.** Shape komponentasi nima uchun ishlatiladi?
+A) Geometrik shakllar chizish uchun
+B) Matn kiritish uchun
+C) Audio yozish uchun
+D) Jadval yaratish uchun
+**Jавоб: A**
+
+**336.** Rasm ustiga obyekt joylashtirish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat internetda
+D) Faqat plugin bilan
+**Jавоб: A**
+
+**337.** Image komponentasi qanday fayllarni ko‘rsatadi?
+A) Grafik fayllarni
+B) Audio fayllarni
+C) Word hujjatlarini
+D) Excel fayllarini
+**Jавоб: A**
+
+**338.** Shape komponentasining shakli qaysi xossada belgilanadi?
+A) Shape
+B) Caption
+C) Text
+D) Checked
+**Jавоб: A**
+
+**339.** Delphi yordamida grafik interfeys yaratish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat Accessda
+D) Faqat HTMLda
+**Jавоб: A**
+
+**340.** Rasm va shakllar bilan ishlash qaysi turdagi ilovalarda muhim?
+A) Grafik ilovalarda
+B) Antiviruslarda
+C) MBBTlarda
+D) Brauzerlarda
+**Javоб: A**
+
+---
+
+# 35-MAVZU: Grafik va animatsion ilovalarga misollar (341–350 test)
+
+**341.** Animatsiya nima?
+A) Harakatlanuvchi tasvir
+B) Jadval
+C) Hisobot
+D) Ma'lumotlar bazasi
+**Jавоб: A**
+
+**342.** Delphi yordamida animatsiya yaratish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat Flashda
+D) Faqat Photoshopda
+**Jавоб: A**
+
+**343.** Animatsiyada ko‘pincha nima ishlatiladi?
+A) Timer
+B) Label
+C) Edit
+D) Query
+**Jавоб: A**
+
+**344.** Koptok harakati ilovasi qaysi mavzuga misol?
+A) Animatsiya
+B) MBBT
+C) Matn muharriri
+D) Antivirus
+**Jавоб: A**
+
+**345.** Grafik ilovalar qaysi komponentlarga tayanadi?
+A) Canvas va Timer
+B) Query va Table
+C) Edit va Memo
+D) Report va Form
+**Jавоб: A**
+
+**346.** Animatsiyada obyekt koordinatalari o‘zgaradimi?
+A) Ha
+B) Yo‘q
+C) Kamdan-kam
+D) Faqat serverda
+**Jавоб: A**
+
+**347.** Delphi grafik dasturlar yaratishga mosmi?
+A) Ha
+B) Yo‘q
+C) Faqat ma'lumotlar bazasi uchun
+D) Faqat web uchun
+**Jавоб: A**
+
+**348.** Animatsiyaning asosiy maqsadi:
+A) Harakatni tasvirlash
+B) Jadval tuzish
+C) Matn kiritish
+D) Hisobot chiqarish
+**Jавоб: A**
+
+**349.** Ranglar palitrasi nima uchun ishlatiladi?
+A) Rang tanlash uchun
+B) Matn yozish uchun
+C) Audio yozish uchun
+D) Jadval yaratish uchun
+**Jавоб: A**
+
+**350.** Grafik ilovalarning asosiy elementi:
+A) Tasvir
+B) Jadval
+C) Hisobot
+D) Forma
+**Jавоб: A**
+
+---
+
+# 36-MAVZU: Delphi bo‘yicha yakuniy mavzular (351–360 test)
+
+**351.** Delphi qaysi dasturlash muhitiga kiradi?
+A) RAD
+B) DBMS
+C) OS
+D) Browser
+**Jавоб: A**
+
+**352.** Delphi dasturida forma nima?
+A) Oyna
+B) Jadval
+C) So‘rov
+D) Hisobot
+**Jавоб: A**
+
+**353.** Buttonning asosiy hodisasi:
+A) OnClick
+B) OnTimer
+C) OnShow
+D) OnPaint
+**Jавоб: A**
+
+**354.** Edit komponentasi nima uchun?
+A) Ma'lumot kiritish
+B) Grafik chizish
+C) Jadval yaratish
+D) Audio yozish
+**Jавоб: A**
+
+**355.** Memo komponentasi nima uchun?
+A) Ko‘p qatorli matn
+B) Grafik
+C) Jadval
+D) Hisobot
+**Jавоб: A**
+
+**356.** CheckBox nima uchun ishlatiladi?
+A) Tanlov uchun
+B) Grafik uchun
+C) Audio uchun
+D) Jadval uchun
+**Jавоб: A**
+
+**357.** RadioGroup vazifasi:
+A) Bitta variant tanlash
+B) Bir nechta variant tanlash
+C) Grafik chizish
+D) Jadval yaratish
+**Jавоб: A**
+
+**358.** Timerning asosiy hodisasi:
+A) OnTimer
+B) OnClick
+C) OnShow
+D) OnCreate
+**Jавоб: A**
+
+**359.** Delphi grafik imkoniyatlari qaysi obyektga asoslanadi?
+A) Canvas
+B) Memo
+C) Edit
+D) Query
+**Jавоб: A**
+
+**360.** Delphi dasturining asosiy afzalligi:
+A) Tez va qulay ilova yaratish
+B) Video montaj
+C) Operatsion tizim yaratish
+D) Antivirus ishlab chiqish
+**Jавоб: A**
+
+---
+
+# 37-MAVZU: Kompyuter grafikasi (Photoshop)
+
+## 37-MAVZU: Grafik obyektlar va kompyuter grafikasi (361–370 test)
+
+**361.** Kompyuter grafikasi nima?
+A) Tasvirlarni yaratish va qayta ishlash usullari
+B) Matn yozish usuli
+C) Dasturlash tili
+D) Operatsion tizim
+**Jавоб: A**
+
+**362.** Tasvirning eng kichik elementi:
+A) Piksel
+B) Bayt
+C) Bit
+D) Vektor
+**Jавоб: A**
+
+**363.** Rastrli grafika nimadan tashkil topadi?
+A) Piksellardan
+B) Formulalardan
+C) Chiziqlardan
+D) Jadvallardan
+**Jавоб: A**
+
+**364.** Vektorli grafika nimaga asoslanadi?
+A) Matematik formulalarga
+B) Piksellarga
+C) Audio signallarga
+D) Matnga
+**Jавоб: A**
+
+**365.** Fraktal grafika nima asosida yaratiladi?
+A) Matematik tenglamalar
+B) Rasmlar
+C) Videolar
+D) Jadvallar
+**Jавоб: A**
+
+**366.** Videokartaning vazifasi:
+A) Grafikani qayta ishlash
+B) Matn yozish
+C) Ovoz yozish
+D) Internet ulash
+**Jавоб: A**
+
+**367.** Photoshop qanday grafik muharrir?
+A) Rastrli
+B) Vektorli
+C) Fraktal
+D) Audio
+**Jавоб: A**
+
+**368.** Rastrli grafikaning kamchiligi:
+A) Kattalashtirilganda sifat yo‘qoladi
+B) Ranglar bo‘lmaydi
+C) Saqlab bo‘lmaydi
+D) Chop etib bo‘lmaydi
+**Jавоб: A**
+
+**369.** Vektorli grafikaning afzalligi:
+A) Sifat yo‘qolmaydi
+B) Hajmi juda katta
+C) Rangsiz
+D) Sekin ishlaydi
+**Jавоб: A**
+
+**370.** Kompyuter grafikasi qaysi sohada qo‘llaniladi?
+A) Dizayn va reklamada
+B) Faqat matematikada
+C) Faqat tarmoqlarda
+D) Faqat MBBTda
+**Jавоб: A**
+
+---
+
+## 38-MAVZU: Photoshop interfeysi va tasvir bilan ishlash (371–380 test)
+
+**371.** Photoshop dasturida yangi fayl yaratish buyrug‘i:
+A) File → New
+B) Edit → New
+C) View → New
+D) Insert → New
+**Jавоб: A**
+
+**372.** Mavjud rasmni ochish buyrug‘i:
+A) Open
+B) Save
+C) Print
+D) Exit
+**Jавоб: A**
+
+**373.** Photoshopda saqlash buyrug‘i:
+A) Save
+B) Copy
+C) Paste
+D) Undo
+**Jавоб: A**
+
+**374.** Zoom uskunasi nima uchun?
+A) Kattalashtirish va kichraytirish
+B) Bo‘yash
+C) O‘chirish
+D) Nusxalash
+**Jавоб: A**
+
+**375.** Photoshopning ishchi maydoni nima deyiladi?
+A) Canvas
+B) Table
+C) Report
+D) Form
+**Jавоб: A**
+
+**376.** Faylni boshqa nom bilan saqlash buyrug‘i:
+A) Save As
+B) Save
+C) Export
+D) Print
+**Jавоб: A**
+
+**377.** Photoshop interfeysida uskunalar paneli nima uchun kerak?
+A) Asboblarni tanlash uchun
+B) Audio yozish uchun
+C) Hisobot chiqarish uchun
+D) Internet ulash uchun
+**Jавоб: A**
+
+**378.** Ctrl+O tugmalari nima qiladi?
+A) Fayl ochadi
+B) Saqlaydi
+C) Chop etadi
+D) Nusxalaydi
+**Jавоб: A**
+
+**379.** Ctrl+S tugmalari nima qiladi?
+A) Saqlaydi
+B) Ochadi
+C) O‘chiradi
+D) Kattalashtiradi
+**Jавоб: A**
+
+**380.** Photoshopda tasvir o‘lchami qaysi menyuda o‘zgartiriladi?
+A) Image
+B) View
+C) Window
+D) Edit
+**Jавоб: A**
+
+---
+
+## 39-MAVZU: Photoshopda tasvirlarni kadrlash (381–390 test)
+
+**381.** Tasvirni kesish uchun qaysi uskuna ishlatiladi?
+A) Crop Tool
+B) Brush Tool
+C) Move Tool
+D) Zoom Tool
+**Jавоб: A**
+
+**382.** Crop Tool vazifasi:
+A) Keraksiz qismlarni kesish
+B) Rang berish
+C) Matn yozish
+D) O‘chirish
+**Jавоб: A**
+
+**383.** Lasso Tool nima uchun ishlatiladi?
+A) Obyekt ajratish
+B) Ranglash
+C) Matn yozish
+D) Saqlash
+**Jавоб: A**
+
+**384.** Magic Wand Tool nima qiladi?
+A) Rang bo‘yicha tanlaydi
+B) Matn yozadi
+C) Grafik chizadi
+D) O‘chiradi
+**Jавоб: A**
+
+**385.** Quick Selection Tool vazifasi:
+A) Tez tanlash
+B) Tez saqlash
+C) Tez chop etish
+D) Tez bo‘yash
+**Jавоб: A**
+
+**386.** Ajratilgan hudud ustida amallar bajarish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat chop etishda
+D) Faqat saqlashda
+**Jавоб: A**
+
+**387.** Magnitli Lasso nima qiladi?
+A) Kontur bo‘ylab tanlaydi
+B) Ranglaydi
+C) O‘chiradi
+D) Chizadi
+**Jавоб: A**
+
+**388.** Selection nima?
+A) Ajratilgan soha
+B) Oyna
+C) Hisobot
+D) Jadval
+**Jавоб: A**
+
+**389.** Crop bajarilgandan keyin nima yuz beradi?
+A) Tasvir kesiladi
+B) Tasvir kattalashadi
+C) Tasvir o‘chadi
+D) Tasvir saqlanadi
+**Jавоб: A**
+
+**390.** Photoshopda obyekt tanlash nima uchun kerak?
+A) Faqat kerakli qism bilan ishlash uchun
+B) Audio yozish uchun
+C) Fayl yopish uchun
+D) Jadval yaratish uchun
+**Jавоб: A**
+
+---
+
+## 40-MAVZU: Photoshopda shakl o‘zgartirish va rang tizimlari (391–400 test)
+
+**391.** RGB modeli nechta rangdan iborat?
+A) 3
+B) 4
+C) 5
+D) 6
+**Jавоб: A**
+
+**392.** RGB dagi R harfi:
+A) Red
+B) Raster
+C) Rotate
+D) Right
+**Jавоб: A**
+
+**393.** RGB dagi G harfi:
+A) Green
+B) Gray
+C) Graphic
+D) Group
+**Jавоб: A**
+
+**394.** RGB dagi B harfi:
+A) Blue
+B) Black
+C) Brush
+D) Border
+**Jавоб: A**
+
+**395.** CMYK asosan qayerda ishlatiladi?
+A) Bosma mahsulotlarda
+B) Internetda
+C) O‘yinlarda
+D) Audio fayllarda
+**Jавоб: A**
+
+**396.** CMYK dagi K nimani bildiradi?
+A) Black
+B) Blue
+C) Brown
+D) Bright
+**Jавоб: A**
+
+**397.** Transform amali nima uchun?
+A) Shaklni o‘zgartirish
+B) Matn yozish
+C) O‘chirish
+D) Chop etish
+**Jавоб: A**
+
+**398.** Rotate nima qiladi?
+A) Aylantiradi
+B) Kattalashtiradi
+C) O‘chiradi
+D) Nusxalaydi
+**Jавоб: A**
+
+**399.** Scale nima qiladi?
+A) O‘lchamni o‘zgartiradi
+B) Rangni o‘zgartiradi
+C) Saqlaydi
+D) Chizadi
+**Jавоб: A**
+
+**400.** Photoshopda ranglar bilan ishlash qaysi menyuda?
+A) Image
+B) Audio
+C) Database
+D) Report
+**Jавоб: A**
+
+---
+
+## 41-MAVZU: Photoshopda mo‘yqalam va matn bilan ishlash (401–410 test)
+
+**401.** Brush Tool nima?
+A) Mo‘yqalam
+B) O‘chirg‘ich
+C) Kesuvchi
+D) Tanlovchi
+**Jавоб: A**
+
+**402.** Brush yordamida nima qilinadi?
+A) Chizish va bo‘yash
+B) Saqlash
+C) Chop etish
+D) O‘chirish
+**Jавоб: A**
+
+**403.** Pencil Tool nima uchun?
+A) Qalam bilan chizish
+B) Kesish
+C) Nusxalash
+D) O‘chirish
+**Jавоб: A**
+
+**404.** Shift tugmasi bilan qalam ishlatilganda:
+A) To‘g‘ri chiziq chiziladi
+B) Rasm saqlanadi
+C) O‘chiriladi
+D) Rang o‘zgaradi
+**Jавоб: A**
+
+**405.** Matn kiritish uskunasi:
+A) Type Tool
+B) Brush Tool
+C) Crop Tool
+D) Zoom Tool
+**Jавоб: A**
+
+**406.** Photoshopda matn alohida qatlamda saqlanadimi?
+A) Ha
+B) Yo‘q
+C) Faqat PDFda
+D) Faqat JPGda
+**Jавоб: A**
+
+**407.** Matnning shriftini o‘zgartirish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat ingliz tilida
+D) Faqat PDFda
+**Jавоб: A**
+
+**408.** Matn rangini o‘zgartirish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat qora rangga
+D) Faqat oq rangga
+**Jавоб: A**
+
+**409.** Photoshopda matn ustida transformatsiya bajarish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat internetda
+D) Faqat plugin bilan
+**Jавоб: A**
+
+**410.** Brush va Pencilning umumiy vazifasi:
+A) Chizish
+B) O‘chirish
+C) Saqlash
+D) Chop etish
+**Jавоб: A**
+
+---
+
+# AXBOROT XAVFSIZLIGI
+
+## 42-MAVZU: Axborot xavfsizligi tushunchasi (411–420 test)
+
+**411.** Axborot xavfsizligi nima?
+A) Axborotni himoyalash
+B) Grafik yaratish
+C) Dasturlash
+D) Video montaj
+**Jавоб: A**
+
+**412.** Identifikatsiya nima?
+A) Foydalanuvchini aniqlash
+B) Parol yaratish
+C) Shifrlash
+D) Fayl saqlash
+**Jавоб: A**
+
+**413.** Avtorizatsiya nima?
+A) Huquqlarni tekshirish
+B) Grafik yaratish
+C) O‘yin o‘ynash
+D) Ovoz yozish
+**Jавоб: A**
+
+**414.** Axborot xavfsizligining asosiy maqsadi:
+A) Maxfiylikni ta'minlash
+B) Audio yozish
+C) Video yaratish
+D) Jadval tuzish
+**Jавоб: A**
+
+**415.** Kompyuter virusi nima?
+A) Zararli dastur
+B) Operatsion tizim
+C) Brauzer
+D) Drayver
+**Jавоб: A**
+
+**416.** Antivirusning vazifasi:
+A) Viruslarni aniqlash va yo‘qotish
+B) Matn yozish
+C) Grafik chizish
+D) Hisobot chiqarish
+**Jавоб: A**
+
+**417.** “Ko‘rinmas” fayl nima?
+A) Yashirilgan fayl
+B) O‘chirilgan fayl
+C) Grafik fayl
+D) Audio fayl
+**Jавоб: A**
+
+**418.** Shifrlash nima uchun kerak?
+A) Ma'lumotni himoyalash uchun
+B) Matn yozish uchun
+C) Grafik yaratish uchun
+D) Ovoz yozish uchun
+**Jавоб: A**
+
+**419.** Axborot xavfsizligining asosiy tamoyillaridan biri:
+A) Maxfiylik
+B) Ranglilik
+C) Tezkorlik
+D) Grafiklilik
+**Jавоб: A**
+
+**420.** Axborotni himoyalash vositalari:
+A) Dasturiy va texnik vositalar
+B) Faqat printerlar
+C) Faqat monitorlar
+D) Faqat skanerlar
+**Jавоб: A**
+
+---
+
+## 43-MAVZU: Mintaqaviy va global kompyuter tarmog‘i va uni himoyalash (421–430 test)
+
+**421.** Kompyuter tarmog‘i nima?
+A) Kompyuterlar o‘rtasidagi aloqa tizimi
+B) Operatsion tizim
+C) Grafik muharrir
+D) Antivirus
+**Jавоб: A**
+
+**422.** LAN nimani anglatadi?
+A) Lokal tarmoq
+B) Global tarmoq
+C) Internet
+D) Server
+**Jавоб: A**
+
+**423.** WAN nimani anglatadi?
+A) Global tarmoq
+B) Lokal tarmoq
+C) Printer tarmog‘i
+D) Kabel turi
+**Jавоб: A**
+
+**424.** Internet qaysi turdagi tarmoq?
+A) Global tarmoq
+B) Lokal tarmoq
+C) Shaxsiy tarmoq
+D) Virtual disk
+**Jавоб: A**
+
+**425.** IP nimaning qisqartmasi?
+A) Internet Protocol
+B) Internal Program
+C) Internet Program
+D) Internal Protocol
+**Jавоб: A**
+
+**426.** IP-adres nima uchun kerak?
+A) Qurilmani aniqlash uchun
+B) Ovoz yozish uchun
+C) Grafik yaratish uchun
+D) Jadval tuzish uchun
+**Jавоб: A**
+
+**427.** SMTP protokoli nima uchun ishlatiladi?
+A) Elektron pochta yuborish uchun
+B) Grafik yuborish uchun
+C) Video yuborish uchun
+D) Audio yuborish uchun
+**Jавоб: A**
+
+**428.** UDP nimaning qisqartmasi?
+A) User Datagram Protocol
+B) Universal Data Program
+C) User Data Package
+D) Universal Datagram Process
+**Jавоб: A**
+
+**429.** Brandmauer (Firewall) nima?
+A) Tarmoq himoya vositasi
+B) Brauzer
+C) O‘yin
+D) Grafik muharrir
+**Jавоб: A**
+
+**430.** Kriptologiya nimani o‘rganadi?
+A) Shifrlash usullarini
+B) Grafikani
+C) Operatsion tizimlarni
+D) Audio ishlovni
+**Jавоб: A**
+
+---
+
+## 44-MAVZU: Elektron hukumat (431–440 test)
+
+**431.** Elektron hukumat nima?
+A) Davlat xizmatlarini elektron shaklda ko‘rsatish tizimi
+B) Operatsion tizim
+C) Brauzer
+D) Grafik muharrir
+**Jавоб: A**
+
+**432.** Elektron hukumatning asosiy maqsadi:
+A) Davlat xizmatlarini qulaylashtirish
+B) O‘yin yaratish
+C) Grafik chizish
+D) Audio yozish
+**Jавоб: A**
+
+**433.** Elektron raqamli imzo (ERI) nima uchun ishlatiladi?
+A) Shaxsni tasdiqlash uchun
+B) Grafik yaratish uchun
+C) Audio yozish uchun
+D) Dastur tuzish uchun
+**Jавоб: A**
+
+**434.** Elektron tijorat nima?
+A) Internet orqali savdo qilish
+B) Grafik yaratish
+C) Tarmoq qurish
+D) Video montaj qilish
+**Jавоб: A**
+
+**435.** Elektron to‘lov tizimlari nima uchun xizmat qiladi?
+A) To‘lovlarni amalga oshirish uchun
+B) Grafik chizish uchun
+C) Audio yozish uchun
+D) Jadval tuzish uchun
+**Jавоб: A**
+
+**436.** MUA nimaning qisqartmasi?
+A) Mail User Agent
+B) Main User Access
+C) Mail Utility Access
+D) Message User Agent
+**Jавоб: A**
+
+**437.** MTA nimaning qisqartmasi?
+A) Mail Transfer Agent
+B) Main Transfer Access
+C) Mail Technical Agent
+D) Message Transfer Access
+**Jавоб: A**
+
+**438.** LDA nimaning qisqartmasi?
+A) Local Delivery Agent
+B) Local Data Access
+C) Logical Delivery Agent
+D) Local Device Agent
+**Jавоб: A**
+
+**439.** Elektron hukumat fuqarolarga nima beradi?
+A) Tezkor xizmatlar
+B) Grafik muharrir
+C) Antivirus
+D) Operatsion tizim
+**Jавоб: A**
+
+**440.** Elektron hukumatning afzalligi:
+A) Vaqt va mablag‘ni tejaydi
+B) Internetni o‘chiradi
+C) Kompyuterni sekinlashtiradi
+D) Fayllarni yo‘q qiladi
+**Jавоб: A**
+
+---
+
+## 45-MAVZU: Interaktiv davlat xizmatlari (441–450 test)
+
+**441.** Interaktiv davlat xizmatlari nima?
+A) Onlayn davlat xizmatlari
+B) Grafik xizmatlar
+C) Audio xizmatlar
+D) Tarmoq xizmatlari
+**Jавоб: A**
+
+**442.** O‘zbekistondagi yagona interaktiv davlat xizmatlari portali:
+A) my.gov.uz
+B) google.com
+C) microsoft.com
+D) ziyonet.uz
+**Jавоб: A**
+
+**443.** my.gov.uz portali nima uchun xizmat qiladi?
+A) Davlat xizmatlarini olish uchun
+B) O‘yin o‘ynash uchun
+C) Grafik yaratish uchun
+D) Video tomosha qilish uchun
+**Jавоб: A**
+
+**444.** Interaktiv xizmatlardan foydalanishning afzalligi:
+A) Navbatlarni kamaytiradi
+B) Internetni o‘chiradi
+C) Kompyuterni sekinlashtiradi
+D) Fayllarni o‘chiradi
+**Jавоб: A**
+
+**445.** Davlat xizmatlarini onlayn olish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat chet elda
+D) Faqat telefon orqali
+**Jавоб: A**
+
+**446.** Interaktiv xizmatlardan foydalanishda ERI kerak bo‘lishi mumkinmi?
+A) Ha
+B) Yo‘q
+C) Har doim emas
+D) Faqat banklarda
+**Jавоб: A**
+
+**447.** my.gov.uz portali qaysi soha bilan bog‘liq?
+A) Elektron hukumat
+B) Grafik dizayn
+C) Dasturlash
+D) Audio ishlov
+**Jавоб: A**
+
+**448.** Interaktiv xizmatlar nimani oshiradi?
+A) Qulaylikni
+B) Xatolarni
+C) Xarajatlarni
+D) Muammolarni
+**Jавоб: A**
+
+**449.** Onlayn xizmatlarning asosiy afzalligi:
+A) Tezkorlik
+B) Sekinlik
+C) Murakkablik
+D) Xavfning oshishi
+**Jавоб: A**
+
+**450.** Interaktiv davlat xizmatlari qaysi texnologiyaga asoslanadi?
+A) Axborot-kommunikatsiya texnologiyalariga
+B) Mexanik texnologiyalarga
+C) Kimyoviy texnologiyalarga
+D) Biologik texnologiyalarga
+**Jавоб: A**
+
+---
+
+## 46-MAVZU: Web-sahifa, web-sayt va web-dizayn tushunchasi (451–460 test)
+
+**451.** Web-sahifa nima?
+A) Internetdagi alohida hujjat
+B) Operatsion tizim
+C) Grafik muharrir
+D) Antivirus
+**Jавоб: A**
+
+**452.** Web-sayt nima?
+A) O‘zaro bog‘langan web-sahifalar to‘plami
+B) Fayl turi
+C) Tarmoq qurilmasi
+D) Dasturlash tili
+**Jавоб: A**
+
+**453.** Web-dizayn nima?
+A) Web-sahifalarni loyihalash va bezash
+B) Ma'lumotlar bazasi yaratish
+C) Operatsion tizim yozish
+D) Antivirus ishlab chiqish
+**Jавоб: A**
+
+**454.** WWW nimaning qisqartmasi?
+A) World Wide Web
+B) Web World Wide
+C) World Web Work
+D) Wide Web World
+**Jавоб: A**
+
+**455.** Web-sahifa yaratish uchun asosiy til:
+A) HTML
+B) Pascal
+C) Python
+D) Delphi
+**Jавоб: A**
+
+**456.** Saytning bosh sahifasi odatda qanday nomlanadi?
+A) index.html
+B) main.doc
+C) home.txt
+D) page.xls
+**Jавоб: A**
+
+**457.** Domen nomiga misol:
+A) google.com
+B) C:\Windows
+C) Excel.xlsx
+D) Word.docx
+**Jавоб: A**
+
+**458.** Web-dizaynning asosiy maqsadi:
+A) Foydalanuvchiga qulay interfeys yaratish
+B) Kompyuter yig‘ish
+C) Printer boshqarish
+D) Ovoz yozish
+**Jавоб: A**
+
+**459.** Internet brauzeriga misol:
+A) Chrome
+B) Excel
+C) Access
+D) Paint
+**Jавоб: A**
+
+**460.** Web-sahifalar qayerda saqlanadi?
+A) Serverda
+B) Printerda
+C) Skanerda
+D) Videokartada
+**Jавоб: A**
+
+---
+
+## 47-MAVZU: Web-dizayn va uning dasturiy ta’minoti (461–470 test)
+
+**461.** Web-sahifa yaratishda ishlatiladigan dastur:
+A) Adobe Dreamweaver
+B) Paint
+C) Calculator
+D) WinRAR
+**Jавоб: A**
+
+**462.** HTML hujjatining asosiy tegi:
+A) <!DOCTYPE html>
+B) <html>
+C) <head>
+D) <body>
+**Javоб: A**
+
+**463.** Web-sahifaning sarlavhasi qaysi tegda yoziladi?
+A) <title>
+B) <h1>
+C) <head>
+D) <body>
+**Jавоб: A**
+
+**464.** CSS nima uchun ishlatiladi?
+A) Dizayn va bezak berish uchun
+B) Ma'lumotlar bazasi yaratish uchun
+C) Audio yozish uchun
+D) O‘yin yaratish uchun
+**Jавоб: A**
+
+**465.** JavaScript nima uchun ishlatiladi?
+A) Interaktivlik yaratish uchun
+B) Grafik chizish uchun
+C) Printer boshqarish uchun
+D) Antivirus yaratish uchun
+**Jавоб: A**
+
+**466.** HTML qaysi turdagi til?
+A) Belgilash tili
+B) Dasturlash tili
+C) Mashina tili
+D) Operatsion tizim
+**Jавоб: A**
+
+**467.** Web-sahifani ko‘rish uchun nima kerak?
+A) Brauzer
+B) Kompilyator
+C) Antivirus
+D) Arxivator
+**Jавоб: A**
+
+**468.** Frontend nima?
+A) Foydalanuvchi ko‘radigan qism
+B) Server qismi
+C) Ma'lumotlar bazasi
+D) Tarmoq protokoli
+**Jавоб: A**
+
+**469.** Backend nima?
+A) Server tomoni
+B) Dizayn qismi
+C) Grafik qismi
+D) Printer qismi
+**Jавоб: A**
+
+**470.** Web-dizaynda ranglar muhimmi?
+A) Ha
+B) Yo‘q
+C) Ba'zan
+D) Faqat mobil ilovalarda
+**Jавоб: A**
+
+---
+
+## 48-MAVZU: Macromedia Flash yordamida web-sahifa yaratish (471–480 test)
+
+**471.** Macromedia Flash nima uchun ishlatilgan?
+A) Animatsiyalar yaratish uchun
+B) Ma'lumotlar bazasi yaratish uchun
+C) Antivirus yozish uchun
+D) Operatsion tizim yaratish uchun
+**Jавоб: A**
+
+**472.** Flash dasturining asosiy imkoniyati:
+A) Animatsiya yaratish
+B) Jadval tuzish
+C) Hisobot chiqarish
+D) Audio yozish
+**Jавоб: A**
+
+**473.** Flashda vaqt shkalasi nima deyiladi?
+A) Timeline
+B) Toolbar
+C) Status Bar
+D) Palette
+**Jавоб: A**
+
+**474.** Flashdagi kadr nima deyiladi?
+A) Frame
+B) Layer
+C) Pixel
+D) Page
+**Jавоб: A**
+
+**475.** Flashda qatlam nima deyiladi?
+A) Layer
+B) Frame
+C) Shape
+D) Object
+**Jавоб: A**
+
+**476.** Flash yordamida banner yaratish mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat videolar
+D) Faqat audio
+**Jавоб: A**
+
+**477.** Flash animatsiyasi qaysi elementga asoslanadi?
+A) Kadrlarga
+B) Jadvallarga
+C) Fayllarga
+D) Hisobotlarga
+**Jавоб: A**
+
+**478.** Flashda obyektlarni harakatlantirish nima deyiladi?
+A) Tween Animation
+B) Paint Animation
+C) Data Animation
+D) Table Animation
+**Jавоб: A**
+
+**479.** Flash texnologiyasi hozir keng qo‘llaniladimi?
+A) Yo‘q, deyarli ishlatilmaydi
+B) Ha, juda keng
+C) Faqat Accessda
+D) Faqat Linuxda
+**Jавоб: A**
+
+**480.** Flashning asosiy vazifasi:
+A) Interaktiv animatsiyalar yaratish
+B) Ma'lumotlar bazasi yaratish
+C) Ovoz yozish
+D) Printer boshqarish
+**Jавоб: A**
+
+---
+
+## 49-MAVZU: Web-sahifalarga rasmli ma’lumotlarni joylash (481–490 test)
+
+**481.** HTMLda rasm joylashtirish uchun qaysi teg ishlatiladi?
+A) <img>
+B) <video>
+C) <audio>
+D) <table>
+**Jавоб: A**
+
+**482.** Rasm manzilini ko‘rsatuvchi atribut:
+A) src
+B) href
+C) alt
+D) width
+**Jавоб: A**
+
+**483.** alt atributining vazifasi:
+A) Muqobil matn ko‘rsatish
+B) Rasmni o‘chirish
+C) Rasmni saqlash
+D) Rasmni aylantirish
+**Jавоб: A**
+
+**484.** width atributi nima qiladi?
+A) Kenglikni belgilaydi
+B) Balandlikni belgilaydi
+C) Rangni o‘zgartiradi
+D) Rasmni o‘chiradi
+**Jавоб: A**
+
+**485.** height atributi nima qiladi?
+A) Balandlikni belgilaydi
+B) Kenglikni belgilaydi
+C) Rangni aylantiradi
+D) Matn qo‘shadi
+**Jавоб: A**
+
+**486.** JPG qanday format?
+A) Grafik format
+B) Audio format
+C) Video format
+D) Matn format
+**Jавоб: A**
+
+**487.** PNG formatining afzalligi:
+A) Shaffof fonni qo‘llab-quvvatlaydi
+B) Audio yozadi
+C) Video saqlaydi
+D) Jadval yaratadi
+**Jавоб: A**
+
+**488.** GIF formati nimani qo‘llab-quvvatlaydi?
+A) Animatsiyani
+B) 3D grafikani
+C) Audio yozishni
+D) Ma'lumotlar bazasini
+**Javоб: A**
+
+**489.** Web-sahifadagi rasmlar nima uchun kerak?
+A) Vizual ko‘rinishni yaxshilash uchun
+B) Internetni o‘chirish uchun
+C) Jadval yaratish uchun
+D) Printer boshqarish uchun
+**Jавоб: A**
+
+**490.** HTMLda rasm yopuvchi tegi bormi?
+A) Yo‘q
+B) Ha
+C) Faqat HTML5 da
+D) Faqat XHTML da
+**Jавоб: A**
+
+---
+
+## 50-MAVZU: Web-sahifalarda formalar yaratish (491–500 test)
+
+**491.** Forma yaratish uchun qaysi teg ishlatiladi?
+A) <form>
+B) <input>
+C) <button>
+D) <fieldset>
+**Jавоб: A**
+
+**492.** Matn kiritish maydoni:
+A) <input type="text">
+B) <textarea>
+C) <select>
+D) <button>
+**Jавоб: A**
+
+**493.** Parol kiritish maydoni:
+A) <input type="password">
+B) <input type="text">
+C) <textarea>
+D) <select>
+**Jавоб: A**
+
+**494.** Tugma yaratish uchun:
+A) <button>
+B) <input>
+C) <a>
+D) <form>
+**Jавоб: A**
+
+**495.** Radio tugma yaratish uchun:
+A) <input type="radio">
+B) <input type="checkbox">
+C) <select>
+D) <button>
+**Jавоб: A**
+
+**496.** Bayroqcha yaratish uchun:
+A) <input type="checkbox">
+B) <input type="radio">
+C) <textarea>
+D) <select>
+**Jавоб: A**
+
+**497.** Ochiluvchi ro‘yxat yaratish uchun qaysi teg ishlatiladi?
+A) <select>
+B) <input>
+C) <button>
+D) <textarea>
+**Jавоб: A**
+
+**498.** Ko‘p qatorli matn maydoni:
+A) <textarea>
+B) <input type="text">
+C) <button>
+D) <select>
+**Jавоб: A**
+
+**499.** Formaning action atributi nimani bildiradi?
+A) Ma'lumot yuboriladigan manzilni
+B) Forma rangini
+C) Forma o‘lchamini
+D) Forma nomini
+**Jавоб: A**
+
+**500.** Formaning method atributiga misol:
+A) GET
+B) IMG
+C) SRC
+D) ALT
+**Jавоб: A**
+
+**501.** Web-sahifalarda animatsiya nima uchun ishlatiladi?
+A) Sahifani jonlantirish uchun
+B) Ma'lumotlar bazasi yaratish uchun
+C) Audio yozish uchun
+D) Antivirus yaratish uchun
+**Javоб: A**
+
+**502.** CSS animatsiyalar qaysi texnologiyaga asoslanadi?
+A) CSS
+B) SQL
+C) Pascal
+D) Delphi
+**Jавоб: A**
+
+**503.** CSS animatsiyasini yaratishda qaysi qoida ishlatiladi?
+A) @keyframes
+B) @media
+C) @font-face
+D) @import
+**Jавоб: A**
+
+**504.** Animatsiyaning davomiyligini belgilovchi xossa:
+A) animation-duration
+B) animation-name
+C) animation-fill-mode
+D) animation-delay
+**Jавоб: A**
+
+**505.** Animatsiya nomini belgilovchi xossa:
+A) animation-name
+B) animation-play
+C) animation-delay
+D) animation-speed
+**Jавоб: A**
+
+**506.** Animatsiyani kechiktirib boshlash uchun:
+A) animation-delay
+B) animation-name
+C) animation-color
+D) animation-width
+**Jавоб: A**
+
+**507.** Animatsiya necha marta takrorlanishini belgilovchi xossa:
+A) animation-iteration-count
+B) animation-name
+C) animation-duration
+D) animation-delay
+**Jавоб: A**
+
+**508.** Animatsiya cheksiz takrorlanishi mumkinmi?
+A) Ha
+B) Yo‘q
+C) Faqat JavaScriptda
+D) Faqat Flashda
+**Jавоб: A**
+
+**509.** Web-animatsiyalar foydalanuvchi e'tiborini nima qiladi?
+A) Jalb qiladi
+B) Kamaytiradi
+C) O‘chiradi
+D) Bloklaydi
+**Jавоб: A**
+
+**510.** Animatsiyalarning asosiy maqsadi:
+A) Interaktivlikni oshirish
+B) Ma'lumotlarni o‘chirish
+C) Internetni tezlashtirish
+D) Operatsion tizim yaratish
+**Jавоб: A**
+
+---
+
+## 52-MAVZU: Tovushli ma'lumotlar bilan ishlash (511–520 test)
+
+**511.** Web-sahifaga audio joylashtirish uchun qaysi teg ishlatiladi?
+A) <audio>
+B) <video>
+C) <img>
+D) <table>
+**Javоб: A**
+
+**512.** Audio faylni avtomatik ijro etuvchi atribut:
+A) autoplay
+B) src
+C) alt
+D) width
+**Javоб: A**
+
+**513.** Ovoz boshqaruv tugmalarini chiqaruvchi atribut:
+A) controls
+B) autoplay
+C) loop
+D) muted
+**Jавоб: A**
+
+**514.** Audio fayl manzilini ko‘rsatuvchi atribut:
+A) src
+B) href
+C) alt
+D) target
+**Jавоб: A**
+
+**515.** Audio takrorlanib ijro etilishi uchun:
+A) loop
+B) controls
+C) autoplay
+D) muted
+**Jавоб: A**
+
+**516.** MP3 qanday format?
+A) Audio format
+B) Grafik format
+C) Video format
+D) Matn format
+**Jавоб: A**
+
+**517.** WAV qanday format?
+A) Audio format
+B) Grafik format
+C) Video format
+D) Arxiv format
+**Jавоб: A**
+
+**518.** Audio element HTMLning qaysi versiyasida kiritilgan?
+A) HTML5
+B) HTML3
+C) XHTML
+D) XML
+**Jавоб: A**
+
+**519.** Web-sahifalarda audio nima uchun ishlatiladi?
+A) Multimedia imkoniyatlarini oshirish uchun
+B) Jadval yaratish uchun
+C) Printer boshqarish uchun
+D) Antivirus yaratish uchun
+**Jавоб: A**
+
+**520.** Muted atributi nima qiladi?
+A) Ovozsiz ijro etadi
+B) Ovoz balandligini oshiradi
+C) Audio o‘chiradi
+D) Audio saqlaydi
+**Jавоб: A**
+
+---
+
+## 53-MAVZU: Web-sahifalar orasida aloqalarni o‘rnatish (521–530 test)
+
+**521.** Gipermurojaat yaratish uchun qaysi teg ishlatiladi?
+A) <a>
+B) <link>
+C) <nav>
+D) <button>
+**Jавоб: A**
+
+**522.** Havola manzilini ko‘rsatuvchi atribut:
+A) href
+B) src
+C) alt
+D) target
+**Jавоб: A**
+
+**523.** Yangi oynada ochish uchun qaysi atribut ishlatiladi?
+A) target="_blank"
+B) href="_blank"
+C) src="_blank"
+D) alt="_blank"
+**Jавоб: A**
+
+**524.** Ichki havola nima?
+A) Sahifaning boshqa qismiga murojaat
+B) Boshqa saytga murojaat
+C) Audio faylga murojaat
+D) Grafik faylga murojaat
+**Jавоб: A**
+
+**525.** Tashqi havola nima?
+A) Boshqa saytga murojaat
+B) Shu sahifaga murojaat
+C) Audio faylga murojaat
+D) Jadvalga murojaat
+**Jавоб: A**
+
+**526.** Havola matni qayerda yoziladi?
+A) <a> tegi ichida
+B) href atributida
+C) title atributida
+D) alt atributida
+**Jавоб: A**
+
+**527.** Elektron pochta havolasi yaratish uchun:
+A) mailto:
+B) smtp:
+C) pop3:
+D) email:
+**Jавоб: A**
+
+**528.** Telefon raqamiga havola yaratish uchun:
+A) tel:
+B) phone:
+C) call:
+D) mobile:
+**Jавоб: A**
+
+**529.** Navigatsiya menyusining asosiy vazifasi:
+A) Sahifalar orasida o‘tishni ta'minlash
+B) Audio ijro etish
+C) Grafik yaratish
+D) Jadval saqlash
+**Jавоб: A**
+
+**530.** Web-saytda havolalar nima uchun kerak?
+A) Navigatsiya uchun
+B) Antivirus uchun
+C) Ovoz yozish uchun
+D) Printer boshqarish uchun
+**Jавоб: A**
+
+---
+
+## 54-MAVZU: Web-dizayn bo‘yicha umumlashtiruvchi dars (531–540 test)
+
+**531.** Web-sahifa yaratishning asosiy tili:
+A) HTML
+B) Pascal
+C) SQL
+D) Delphi
+**Jавоб: A**
+
+**532.** Web-sahifaga dizayn beruvchi texnologiya:
+A) CSS
+B) HTML
+C) SQL
+D) Access
+**Jавоб: A**
+
+**533.** Interaktivlik yaratish uchun ishlatiladi:
+A) JavaScript
+B) Paint
+C) Excel
+D) Word
+**Jавоб: A**
+
+**534.** Rasm joylashtirish tegi:
+A) <img>
+B) <video>
+C) <audio>
+D) <table>
+**Jавоб: A**
+
+**535.** Gipermurojaat tegi:
+A) <a>
+B) <link>
+C) <nav>
+D) <button>
+**Jавоб: A**
+
+**536.** Forma yaratish tegi:
+A) <form>
+B) <input>
+C) <button>
+D) <textarea>
+**Jавоб: A**
+
+**537.** Audio qo‘shish tegi:
+A) <audio>
+B) <video>
+C) <img>
+D) <table>
+**Jавоб: A**
+
+**538.** Web-dizaynning asosiy maqsadi:
+A) Qulay va chiroyli sayt yaratish
+B) Operatsion tizim yaratish
+C) Antivirus yaratish
+D) Ma'lumotlar bazasi yaratish
+**Jавоб: A**
+
+**539.** WWW nimani anglatadi?
+A) World Wide Web
+B) Web World Wide
+C) Wide Web Work
+D) World Web Work
+**Jавоб: A**
+
+**540.** Web-sayt nima?
+A) O‘zaro bog‘langan web-sahifalar majmui
+B) Grafik fayl
+C) Audio fayl
+D) Operatsion tizim
+**Javоб: A**
