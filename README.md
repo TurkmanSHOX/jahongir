@@ -34,4 +34,4 @@ Full-stack educational platform for teaching Informatics and Physics using innov
 - Lessons: /api/lessons/
 - Tests: /api/tests/
 - Results: /api/results/
-- Analytics: /api/analytics/
+- Analytics: /api/analytics/# jahongir
